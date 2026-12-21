@@ -32,17 +32,6 @@ Node 20+. Copy `.env.example` to `.env` if you want to force a data mode:
 
 No basemap key is needed: the basemap is OpenFreeMap (keyless).
 
-## Deploying on Render
-
-Not yet deployed or verified on Render. Settings to use:
-
-- **Service type:** Static Site
-- **Build command:** `npm ci && npm run build`
-- **Publish directory:** `dist`
-- **Redirects/Rewrites:** add a rewrite rule, Source `/*`, Destination `/index.html`, Action **Rewrite**
-  (the app keeps its state in the query string, so this mainly guards deep links)
-- **Environment:** `VITE_DATA_MODE=live` (and a Node version of 20 or newer, e.g. `NODE_VERSION=20`)
-
 ## How it maps to iNaturalist
 
 | Concern | Approach | Evidence |
