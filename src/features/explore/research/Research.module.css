@@ -1,0 +1,388 @@
+.page {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface-panel);
+}
+.body {
+  /* Same pattern as Discover: the query builder floats over the workspace, which runs
+     the full width behind it (Steph, 2026-12-21). */
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.body[data-builder="open"] .workspace {
+  padding-left: calc(24px + var(--sidebar-width) + 20px);
+}
+.collapsedBar {
+  flex: none;
+  padding: 16px 0 0 16px;
+}
+.workspace {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 20px 16px;
+}
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.headText {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.eyebrowRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tag {
+  padding: 3px 7px;
+  border-radius: var(--radius-sm);
+  background: var(--color-tint-accent);
+  color: var(--color-accent);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+}
+.title {
+  font-size: var(--text-title-lg);
+  line-height: 36px;
+  font-weight: var(--weight-medium);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.chipsLabel {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+  margin-right: 3px;
+}
+.chips .appliedChip {
+  height: 24px;
+  padding: 0 5px;
+  border: 0;
+  border-radius: var(--radius-chip);
+  background: var(--color-chip-applied);
+  color: var(--color-text-accent);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
+}
+.headActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.more {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 34px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-field);
+  color: var(--color-accent);
+}
+.banner {
+  flex: none;
+}
+.inlineBtn {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  font-weight: var(--weight-semibold);
+}
+
+/* Figma 79:11138: metric cards are the result tabs; layout switch sits beside them. */
+.metricsRow {
+  flex: none;
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+}
+.metrics {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding: 3px 4px;
+  background: var(--color-surface-quiet);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.metricTabs {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: 3px;
+  height: 52px;
+}
+.metricTab {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0 7px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-text);
+}
+.metricTab:hover {
+  background: var(--color-surface-subtle);
+}
+.metricTab[aria-selected="true"] {
+  background: var(--color-surface-field);
+  border-color: var(--color-border);
+}
+.mtLabel {
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+.metricTab[aria-selected="true"] .mtLabel {
+  color: var(--color-text-accent);
+}
+.mtValue {
+  font-size: var(--text-metric);
+  font-weight: var(--weight-medium);
+  color: var(--color-text);
+  white-space: nowrap;
+}
+.mtValue[data-stale="true"] {
+  color: var(--color-text-muted);
+}
+.noted {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: help;
+}
+.infoBtn {
+  flex: none;
+  display: grid;
+  place-items: center;
+  height: 34px;
+  padding: 0 13px;
+  margin-right: 4px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-quiet);
+  color: var(--color-accent);
+}
+.infoBtn:hover {
+  background: var(--color-tint-selected);
+}
+.views {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  background: var(--color-surface-quiet);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.viewBtn {
+  width: 60px;
+  height: 50px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: var(--text-heading);
+  font-weight: var(--weight-semibold);
+}
+.viewBtn:hover {
+  background: var(--color-surface-subtle);
+}
+.viewBtn[aria-pressed="true"] {
+  background: var(--color-surface-field);
+  color: #000;
+}
+
+.panel {
+  flex: 1;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.mapCard {
+  flex: none;
+  height: var(--map-h, 258px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  --attrib-left: auto;
+}
+.panel[data-view="map"] .mapCard {
+  flex: 1;
+  height: auto;
+  min-height: 480px;
+}
+.mapCard :global(.maplibregl-ctrl-bottom-left) {
+  left: auto;
+  right: 6px;
+}
+.mapTag {
+  position: absolute;
+  z-index: 3;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: var(--radius-chip);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-accent);
+}
+.mapTagIcon {
+  width: 8px;
+  height: 7px;
+  border: 1px solid var(--color-boundary-stroke);
+  border-radius: 1px;
+}
+.mapLegend {
+  position: absolute;
+  z-index: 3;
+  left: 12px;
+  bottom: 12px;
+}
+
+.previewBar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-body);
+}
+.previewNote {
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.landingMap {
+  flex: 1;
+  min-height: 360px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+.landingMap :global(.maplibregl-ctrl-bottom-left) {
+  left: auto;
+  right: 6px;
+}
+.empty {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.buildTitle {
+  font-size: 18px;
+  font-weight: var(--weight-medium);
+}
+.buildText {
+  font-size: var(--text-body);
+  line-height: 18px;
+  color: var(--color-text-muted);
+}
+.buildActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+/* Split view: drag handle between map and table. Sits in the 10px gap. */
+.splitter {
+  position: relative;
+  flex: none;
+  height: 12px;
+  margin: -11px 0;
+  z-index: 3;
+  cursor: row-resize;
+  touch-action: none;
+}
+.splitter::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 40px;
+  height: 4px;
+  transform: translate(-50%, -50%);
+  border-radius: 2px;
+  background: var(--color-border-control);
+  opacity: 0.45;
+  transition: opacity 120ms;
+}
+.splitter:hover::after,
+.splitter:focus-visible::after,
+.splitter:active::after {
+  opacity: 1;
+}
+.splitter:hover,
+.splitter:active {
+  background: linear-gradient(180deg, transparent 5px, var(--color-accent) 5px 7px, transparent 7px);
+}
+
+/* ---------- tablet widths (Steph, 2026-12-21: usable down to a 10-inch tablet) ---------- */
+@media (max-width: 1279px) { /* = NARROW_QUERY in shared.tsx */
+  /* The builder floats over the results instead of pushing them aside. */
+  .body[data-builder="open"] .workspace {
+    padding-left: 20px;
+  }
+  .header {
+    flex-wrap: wrap;
+  }
+  .headText {
+    flex-basis: 100%;
+  }
+  .metricsRow {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+  .metrics {
+    flex: 1 1 440px;
+  }
+  .mtLabel {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.2;
+  }
+  .metricTabs {
+    height: auto;
+    min-height: 52px;
+  }
+  .metricTab {
+    padding: 6px 7px;
+  }
+}

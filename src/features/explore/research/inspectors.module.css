@@ -1,0 +1,186 @@
+.panel {
+  position: relative;
+  flex: none;
+  width: 334px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--color-surface);
+  border-left: 1px solid var(--color-border);
+}
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 16px 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+.headRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.eyebrow {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 1.25px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+.close {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: var(--color-surface-quiet);
+  color: var(--color-text-muted);
+}
+.title {
+  font-size: var(--text-title-md);
+  font-weight: var(--weight-medium);
+  line-height: 1.25;
+}
+.sub {
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+}
+.body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 16px;
+}
+.group {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.groupTitle {
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  margin-bottom: 8px;
+}
+.photo {
+  display: block;
+  width: 100%;
+  /* Mock: 160px tall at the 334px panel's 302px content width; keeps that ratio as the panel widens. */
+  aspect-ratio: 302 / 160;
+  height: auto;
+  object-fit: cover;
+  border-radius: var(--radius-chip);
+}
+.credit {
+  margin-top: 4px;
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.muted {
+  margin-top: 4px;
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.dl {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.item {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 8px;
+  font-size: var(--text-small);
+}
+.item dt {
+  color: var(--color-text-muted);
+}
+.item dd {
+  margin: 0;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: #14291c40;
+}
+.dialog {
+  position: fixed;
+  z-index: 71;
+  top: 96px;
+  right: 24px;
+  width: 450px;
+  max-height: calc(100vh - 120px);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-modal);
+  box-shadow: var(--shadow-xl);
+}
+.dialogTitle {
+  font-size: var(--text-title-md);
+  font-weight: var(--weight-semibold);
+}
+.note {
+  padding: 10px 0;
+}
+.noteText {
+  font-size: var(--text-small);
+  line-height: 16px;
+  color: var(--color-text-muted);
+  margin-top: -4px;
+}
+
+/* Drag handle on the inspector's left edge. */
+.resizer {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  left: -5px;
+  width: 10px;
+  cursor: col-resize;
+  touch-action: none;
+}
+.resizer::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 3px;
+  width: 4px;
+  height: 36px;
+  transform: translateY(-50%);
+  border-radius: 2px;
+  background: var(--color-border-control);
+  opacity: 0;
+  transition: opacity 120ms;
+}
+.resizer:hover::after,
+.resizer:focus-visible::after,
+.resizer:active::after {
+  opacity: 1;
+}
+.resizer:hover,
+.resizer:active {
+  background: linear-gradient(90deg, transparent 4px, var(--color-accent) 4px 6px, transparent 6px);
+}
+
+/* Tablet widths: the record panel overlays the results from the right edge. */
+@media (max-width: 1279px) { /* = NARROW_QUERY in shared.tsx */
+  .panel {
+    position: absolute;
+    z-index: 30;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    box-shadow: var(--shadow-lg);
+  }
+}

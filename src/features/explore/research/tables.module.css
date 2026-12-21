@@ -1,0 +1,368 @@
+.card {
+  flex: 1;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-records-head);
+}
+.cardTitle {
+  font-size: 15px; /* Steph, 2026-12-21: up from 13px */
+  font-weight: var(--weight-bold);
+  color: #fff;
+}
+.chipBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-quiet);
+  color: var(--color-text);
+  font-size: var(--text-caption);
+}
+.scroll {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-small);
+}
+.table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 7px 10px;
+  background: var(--color-surface-subtle);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  font-size: var(--text-body); /* Steph, 2026-12-21: up from 10px regular */
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+.table td {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+.table tbody tr {
+  cursor: pointer;
+}
+.table tbody tr:hover {
+  background: var(--color-surface-subtle);
+}
+.table tbody tr[data-selected="true"] {
+  background: var(--color-tint-accent);
+}
+.table a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.table a:hover {
+  text-decoration: underline;
+}
+.rowBtn,
+.rowBtnName {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--color-accent);
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+  text-align: left;
+}
+.rowBtnName {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-text);
+}
+.thumb {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  object-fit: cover;
+  background: var(--color-surface-quiet);
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  /* Same size as the observation photos (Steph, 2026-12-21). */
+  width: 83px;
+  height: 83px;
+  border-radius: 4px; /* same rounded square as the photos on the other tabs (Steph, 2026-12-21) */
+  object-fit: cover;
+  background: var(--color-tint-accent);
+  color: var(--color-text-accent);
+  font-size: var(--text-title-sm);
+  font-weight: var(--weight-semibold);
+}
+.sci {
+  display: block;
+  font-size: var(--text-small);
+}
+.muted {
+  color: var(--color-text-muted);
+}
+.loc {
+  max-width: 200px;
+}
+.obscured {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--color-surface-quiet);
+  color: var(--color-text-muted);
+  font-size: var(--text-micro);
+  font-weight: var(--weight-semibold);
+}
+.bar {
+  display: block;
+  width: 140px;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--color-bar-track);
+  box-shadow: inset 0 0 0 1px var(--color-bar-track-edge); /* full length is visible even when the bar is nearly empty */
+  overflow: hidden;
+}
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--color-accent);
+}
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 12px;
+  border-top: 1px solid var(--color-border);
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.pager {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pager button {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-quiet);
+  color: var(--color-text);
+}
+.pager button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.pager [aria-current] {
+  display: grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  border-radius: var(--radius-sm);
+  background: var(--color-tint-accent);
+  color: var(--color-text-accent);
+  font-weight: var(--weight-semibold);
+}
+.noted {
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: help;
+}
+.error {
+  margin: 12px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  background: var(--color-danger-tint);
+  color: var(--color-danger-text);
+  font-size: var(--text-small);
+}
+.error button {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+}
+
+
+/* Observation records: thumbnails 30% larger than the 30px default (Steph, 2026-12-21). */
+.thumbObs {
+  /* Then 40% larger (55px), then 50% larger again: 55px × 1.5 ≈ 83px. */
+  width: 83px;
+  height: 83px;
+}
+.sortMenu {
+  z-index: 50;
+  min-width: 220px;
+  padding: 4px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+.sortMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px 7px 6px;
+  border-radius: var(--radius-chip);
+  font-size: var(--text-body);
+  color: var(--color-text);
+  cursor: pointer;
+  outline: none;
+}
+.sortMenuItem[data-highlighted] {
+  background: var(--color-tint-selected);
+}
+.sortMenuItem[data-state="checked"] {
+  color: var(--color-text-accent);
+  font-weight: var(--weight-semibold);
+}
+.sortCheck {
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+}
+.sortMenuNote {
+  margin-top: 4px;
+  padding: 6px 10px 4px;
+  border-top: 1px solid var(--color-border);
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.pageSortNote {
+  flex: none;
+  padding: 6px 12px;
+  background: var(--color-warning-tint);
+  color: var(--color-warning-text);
+  font-size: var(--text-small);
+  border-bottom: 1px solid var(--color-border);
+}
+.linkBtn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.commonCol {
+  font-size: var(--text-small);
+  color: var(--color-text);
+}
+/* Metadata column: photo attribution and license (QA-05), moved out of the name cell. */
+.meta {
+  min-width: 160px;
+  max-width: 240px;
+  font-size: var(--text-caption);
+  line-height: 14px;
+  color: var(--color-text-muted);
+}
+/* Media count on the photo, replacing the Media column (Steph, 2026-12-21). */
+.photoWrap {
+  position: relative;
+  display: block;
+  width: 83px;
+}
+.mediaBadge {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 5px;
+  border-radius: var(--radius-xs);
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+}
+.rgCell {
+  text-align: center;
+}
+.rgCheck {
+  color: var(--color-accent);
+  vertical-align: middle;
+}
+.rgNo {
+  color: var(--color-status-no);
+  vertical-align: middle;
+}
+
+/* Taxonomic aggregation: even columns. */
+.taxaTable {
+  table-layout: fixed;
+  min-width: 760px; /* below this the card scrolls sideways instead of crushing the text columns */
+}
+.colPhoto {
+  width: 115px; /* 83 px thumbnail + cell padding */
+}
+.colName {
+  width: 18%;
+}
+.colRank {
+  width: 140px;
+}
+.colCount {
+  width: 160px;
+}
+.taxaTable td,
+.taxaTable th {
+  overflow-wrap: anywhere;
+}
+.taxaTable .meta {
+  min-width: 0;
+  max-width: none;
+}
+
+/* Identifiers and observers: narrow fixed columns, wide relative bar. */
+.peopleTable {
+  table-layout: fixed;
+  min-width: 700px;
+}
+.colPlace {
+  width: 52px; /* "Rank" label plus 10 px padding each side (Steph, 2026-12-21) */
+}
+.colUser {
+  width: 20%;
+}
+.peopleTable td,
+.peopleTable th {
+  overflow-wrap: anywhere;
+}
+.peopleTable .bar {
+  width: 100%; /* fills the column, which takes the table's remaining width (Steph, 2026-12-21) */
+}
+.peopleTable .colCount {
+  width: 130px;
+}
