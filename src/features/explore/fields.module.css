@@ -1,0 +1,189 @@
+.optPhoto {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 7px;
+  object-fit: cover;
+  background: var(--color-surface-quiet);
+}
+.optIcon {
+  flex: none;
+  color: var(--color-text-muted);
+}
+.optText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.optName {
+  font-size: var(--text-body);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text);
+}
+.optSub {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* date pane */
+.datePane {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.paneHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.paneTitle {
+  flex: 1;
+  font-size: var(--text-popover-title);
+  font-weight: var(--weight-semibold);
+}
+.paneClose {
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 18px;
+  line-height: 1;
+  padding: 0;
+}
+.paneClose:hover {
+  background: var(--color-surface-quiet);
+}
+.dateModes {
+  gap: 4px;
+  border-radius: 7px;
+}
+.dateModes span {
+  height: 26px !important;
+  padding: 0 5px !important; /* four modes must fit the 308px sidebar */
+  font-size: var(--text-micro) !important;
+}
+.paneLabel {
+  display: block;
+  font-size: var(--text-body);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text);
+  padding: 0;
+  margin-bottom: 8px;
+}
+.monthSet {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.monthGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+.month {
+  position: relative;
+  display: flex;
+}
+.month input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.month span {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  height: 30px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface-field);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+}
+.month[data-on="true"] span {
+  background: var(--color-tint-selected);
+  border-color: var(--color-border-selected);
+  color: var(--color-text-accent);
+}
+.month input:focus-visible + span {
+  box-shadow: var(--focus-ring);
+}
+.dateInput {
+  display: flex;
+  flex-direction: column;
+  /* Fit narrow panels: shrink, and wrap To under From when there's no room. */
+  flex: 1 1 118px;
+  min-width: 0;
+}
+.dateInput input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 34px;
+  padding: 0 6px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-field);
+  font-size: var(--text-body);
+}
+.rangeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.paneNote {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+  line-height: 15px;
+}
+.paneActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* origin + media */
+.origin > label:nth-of-type(1),
+.origin > label:nth-of-type(2) {
+  flex: 0 0 52px;
+}
+.media {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.mediaHead {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 0;
+  margin-bottom: 6px;
+}
+.mediaTitle {
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+}
+.mediaStatus {
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.mediaRow {
+  display: flex;
+  gap: 12px;
+}
+
+.optCredit {
+  font-size: var(--text-micro);
+  line-height: 12px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
