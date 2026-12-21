@@ -1,0 +1,273 @@
+.layout {
+  display: flex;
+  flex: 1;
+  min-height: 680px;
+}
+.mapArea {
+  --side: 346px; /* left edge for overlays beside the search panel */
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.map {
+  position: absolute;
+  inset: 0;
+  --attrib-left: var(--side);
+  --search-area-left: calc(var(--side) + (100% - var(--side)) / 2);
+}
+
+/* ---------- sidebar ---------- */
+.sidebar {
+  position: absolute;
+  z-index: 10;
+  top: 24px;
+  left: 24px;
+  width: var(--sidebar-width);
+  max-height: calc(100% - 48px);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+  background: var(--color-sidebar);
+  border: 1px solid var(--color-border-card);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-lg);
+}
+.title {
+  font-size: var(--text-display);
+  font-weight: var(--weight-semibold);
+  line-height: 1.2;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.mapHint {
+  margin-top: 6px;
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+.mapHint strong {
+  color: var(--color-accent);
+  font-weight: var(--weight-semibold);
+}
+.divider {
+  border: 0;
+  height: 1px;
+  background: var(--color-border);
+  margin: 1px 0 0;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+}
+.searching {
+  opacity: 0.7;
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+}
+.inlineLink {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--color-accent);
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  font-size: inherit;
+}
+
+/* ---------- applied filters ---------- */
+.applied {
+  position: absolute;
+  z-index: 8;
+  top: 24px;
+  left: calc(var(--side) - 2px);
+  max-width: calc(100% - var(--side) - 22px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+.appliedHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-overlay);
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+.dot[data-state="loading"] {
+  background: var(--color-border-selected);
+}
+.dot[data-state="failed"] {
+  background: var(--color-danger-text);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+}
+.edit {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  border: 0;
+  background: none;
+  color: var(--color-accent);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+}
+
+/* ---------- landing card ---------- */
+.landing {
+  position: absolute;
+  z-index: 8;
+  top: 24px;
+  left: var(--side);
+  max-width: calc(100% - var(--side) - 24px);
+  padding: 14px 14px 13px;
+  background: var(--color-surface-manila); /* Steph, 2026-12-21 */
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+.landingEyebrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-overlay);
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+.landingTitle {
+  margin-top: 6px;
+  font-family: "Kalam", var(--font-sans); /* Steph, 2026-12-21 (tried Patrick Hand first) */
+  font-size: var(--text-title-lg);
+  font-weight: 400;
+  line-height: 1.25;
+}
+.landingSub {
+  margin-top: 4px;
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.toast {
+  position: absolute;
+  z-index: 8;
+  top: 108px;
+  left: calc(var(--side) - 2px);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-accent);
+}
+
+.legend {
+  position: absolute;
+  z-index: 6;
+  left: var(--side);
+  bottom: 68px;
+  max-width: calc(100% - var(--side) - 72px); /* wraps instead of running under the map controls */
+}
+
+.guidePill {
+  position: absolute;
+  z-index: 8;
+  top: 24px;
+  right: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text-accent);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---------- foldable search panel (tablet widths) ---------- */
+.titleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sidebar[hidden] {
+  display: none;
+}
+.sideCollapse {
+  display: none; /* desktop keeps the mock: panel always open */
+}
+@media (max-width: 1279px) { /* = NARROW_QUERY in shared.tsx */
+  .sideCollapse {
+    display: grid;
+  }
+}
+.mapArea[data-sidebar="collapsed"] {
+  --side: 24px;
+}
+.mapArea[data-sidebar="collapsed"] .applied,
+.mapArea[data-sidebar="collapsed"] .landing {
+  top: 72px;
+}
+.mapArea[data-sidebar="collapsed"] .toast {
+  top: 156px;
+}
+.sidePill {
+  position: absolute;
+  z-index: 10;
+  top: 24px;
+  left: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text-accent);
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  box-shadow: var(--shadow-md);
+}

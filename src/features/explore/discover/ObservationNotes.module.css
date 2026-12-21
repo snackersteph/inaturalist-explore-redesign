@@ -1,0 +1,159 @@
+/* Field notes for one observation; shares the Field guide shell (FieldGuide.module.css). */
+.back {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-accent);
+  font: inherit;
+  font-size: var(--text-body);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+.back:hover {
+  text-decoration: underline;
+}
+.sci {
+  font-size: var(--text-heading);
+  color: var(--color-text-muted);
+}
+.badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rank {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+.body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 18px;
+}
+.figure {
+  position: relative;
+  margin: 0;
+}
+.photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-quiet);
+}
+.count {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+}
+.credit {
+  margin-top: 6px;
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.noPhoto {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-quiet);
+  color: var(--color-text-muted);
+  font-size: var(--text-body);
+}
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+}
+.facts > div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 8px;
+  font-size: var(--text-body);
+}
+.facts dt {
+  color: var(--color-text-muted);
+}
+.facts dd {
+  margin: 0;
+  color: var(--color-text);
+}
+.obscured {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px;
+  border-radius: var(--radius-xs);
+  background: var(--color-surface-quiet);
+  font-size: var(--text-caption);
+  color: var(--color-text-muted);
+}
+.actions {
+  flex: none;
+  display: flex;
+  gap: 8px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--color-border-warm);
+}
+
+/* Textured paper (Steph, 2026-12-21; not in mocks, derived). CSS-generated grain and fibres over a
+   warm cream, plus a soft edge shade. Text stays on a light ground, so contrast still passes AA. */
+.paper {
+  background-color: #f6efdd;
+  background-image:
+    radial-gradient(ellipse at 50% 40%, transparent 55%, #8a6a3026 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.09' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.2  0 0 0 0.9 -0.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='0.28'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.36  0 0 0 0 0.28  0 0 0 0 0.16  0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.42'/%3E%3C/svg%3E");
+  background-size: 100% 100%, 480px 480px, 220px 220px;
+}
+.paper .actions {
+  background: transparent;
+}
+
+/* Spiral binding down the left edge, so the notes read as a notebook page (Steph, 2026-12-21; not in
+   mocks, derived). Decorative only: a pseudo-element, ignored by assistive tech and the pointer. */
+.paper {
+  position: relative;
+  border-left: 0;
+}
+.paper::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: 6px;
+  bottom: 6px;
+  left: -12px;
+  width: 34px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='24'%3E%3Cdefs%3E%3ClinearGradient id='m' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e9eaec'/%3E%3Cstop offset='.5' stop-color='%23a3a6ab'/%3E%3Cstop offset='1' stop-color='%23606368'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='24' cy='13' r='3.2' fill='%233b3226' fill-opacity='.55'/%3E%3Cpath d='M24.5 13.5C20 4.5 8 3.5 4 9.5c-1.6 2.4-.6 4.6 1.6 5' fill='none' stroke='%2332343a' stroke-opacity='.35' stroke-width='4' stroke-linecap='round' transform='translate(.6 1.4)'/%3E%3Cpath d='M24.5 13.5C20 4.5 8 3.5 4 9.5c-1.6 2.4-.6 4.6 1.6 5' fill='none' stroke='url(%23m)' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M20 7.2C15 4.6 9 5 6 8.4' fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='1' stroke-linecap='round'/%3E%3C/svg%3E") 0 0 / 34px 24px repeat-y;
+  pointer-events: none;
+}
+.paper > header,
+.paper > .body,
+.paper > .actions {
+  padding-left: 34px;
+}
+
+/* Observation name in the same hand as the Discover landing title (Steph, 2026-12-21). */
+.handTitle {
+  font-family: "Kalam", var(--font-sans);
+  font-weight: 400;
+  line-height: 1.2;
+}
