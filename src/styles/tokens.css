@@ -1,0 +1,150 @@
+/*
+ * Design tokens. Every value comes from Figma design context (docs/tokens.md),
+ * with the merges Steph confirmed (DECISIONS.md T1–T3).
+ * Values marked "derived" are not in the mocks.
+ */
+:root {
+  /* Text */
+  --color-text: #22362c;
+  --color-text-muted: #4c6055;
+  --color-text-accent: #204d39;
+  --color-accent: #286047;
+  --color-on-accent: #ffffff;
+  /* Selected record on the Research map: yellow star with a dark outline for 3:1 on any basemap (Steph, 2026-12-21). */
+  --marker-selected-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3 1.7 9.3l7.2-.9z' fill='%23f5c518' stroke='%233d2e00' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E");
+  /* Figma 79:9794 (Steph, 2026-12-21). Mock values darkened for AA with white text, Steph approved. */
+  --color-cta: #b85a10; /* mock #d9711c, 3.3:1 → 4.7:1 */
+  --color-cta-hover: #a9520e;
+  --color-records-head: #1f7aa6; /* mock #3096c5, 3.3:1 → 4.8:1 */
+  --color-chip-applied: #ffeaac; /* mock value; #204d39 text is 8.1:1 */
+  --color-bar-track: #cfd6d1; /* empty part of relative bars; outlined by --color-bar-track-edge */
+  --color-bar-track-edge: #6f7d75; /* 4.3:1 on the surface (Steph, 2026-12-21) */
+  --color-status-no: #6b7280; /* grey x for "not Research Grade": 4.8:1 on white, 4.3:1 on the selected row (Steph, 2026-12-21) */
+
+  /* Surfaces */
+  --color-surface: #fffefa;
+  --color-sidebar: #ffffff; /* Explore side panels, pure white (Steph, 2026-12-21) */
+  --color-surface-field: #ffffff;
+  --color-surface-panel: #faf7ef;
+  /* Community activity card on Discover, manila-folder yellow (Steph, 2026-12-21; derived, not in mocks). */
+  --color-surface-manila: #f4e4b5;
+  --color-surface-quiet: #f2f3ee;
+  --color-surface-subtle: #f7f8f3;
+  --color-tint-accent: #eaf3e8;
+  --color-tint-selected: #eef4ec;
+  --color-badge-dark: #253a30;
+
+  /* Borders */
+  --color-border: #dce3d9;
+  --color-border-card: #e0e5da;
+  --color-border-panel: #cbd5c8;
+  --color-border-warm: #dddcd0;
+  --color-border-control: #7f9185; /* T2: darkened from #9aaba0 for 3:1 */
+  --color-border-selected: #9db9a5;
+
+  /* Status */
+  --color-danger-text: #804f34;
+  --color-danger-tint: #f6eadd;
+  --color-warning-text: #76521e;
+  --color-warning-tint: #f7efd9;
+
+  /* Map */
+  --color-draft-label: #fff5df;
+  --color-draft-key: #fff1d4;
+  --color-draft-stroke: #976b2b;
+  --color-draft-fill: #e7c9831a;
+  --color-boundary-stroke: #527c60;
+  --color-boundary-fill: #dceadc;
+  --color-cluster-fill: #e4eee2;
+  --color-cluster-stroke: #6d9676;
+  --color-map-placeholder: #dbe8e5;
+
+  /* Type */
+  --font-sans: "Lato", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --text-display: 34px;
+  --text-title-xl: 30px;
+  --text-title-lg: 27px;
+  --text-title-md: 23px;
+  --text-title-sm: 21px;
+  --text-popover-title: 19px;
+  --text-metric: 20px;
+  --text-heading: 14px;
+  --text-label: 13px;
+  --text-body: 12px;
+  --text-small: 11px;
+  --text-caption: 10px;
+  --text-micro: 9px;
+  --tracking-eyebrow: 1.4px;
+  --tracking-overlay: 0.9px;
+
+  /* Space */
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 4px;
+  --space-5: 5px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-18: 18px;
+  --space-22: 22px;
+  --space-24: 24px;
+
+  /* Radii */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-chip: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-modal: 13px;
+  --radius-2xl: 15px;
+  --radius-pill: 19px;
+
+  /* Shadows (T1: sm/sm-strong merged) */
+  --shadow-sm: 0 3px 6px #17302424;
+  --shadow-md: 0 3px 12px #17302424;
+  --shadow-marker: 0 3px 12px #17302440;
+  --shadow-lg: 0 5px 10px #1a332624;
+  --shadow-xl: 0 16px 36px #14291c38;
+
+  /* Focus (derived, T2) */
+  --focus-ring: 0 0 0 2px var(--color-surface), 0 0 0 4px var(--color-accent);
+
+  /* Motion (derived) */
+  --duration-fast: 120ms;
+  --duration-med: 180ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Site footer (Figma 78:8591) */
+  --color-footer-bg: #666666;
+  --color-footer-text: #f5f5f5;
+  --color-footer-text-muted: #ebebeb;
+  --color-footer-divider: #ffffff3b;
+  --color-footer-control-bg: #484848;
+  --color-footer-control-border: #ffffff59;
+  --color-footer-cta: #74ac00;
+  --color-footer-cta-text: #1e1e1e;
+  --color-social-facebook: #1877f2;
+  --color-social-instagram: #1e1e1e;
+  --color-social-bluesky: #1185fe;
+  --weight-bold: 700;
+  --footer-content-width: 1140px;
+
+  /* Layout */
+  --page-gutter: 48px; /* side margin for the whole screen (Steph, 2026-12-21) */
+  --nav-height: 64px;
+  --sidebar-width: 308px;
+  --guide-width: clamp(300px, 32vw, 384px); /* 384 on desktop, narrower on tablets */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-med: 0ms;
+  }
+}
