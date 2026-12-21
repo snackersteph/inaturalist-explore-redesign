@@ -1,0 +1,147 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 16.2px 120px 12.6px;
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  /* 90% of the Figma content width, inside at least 120px side margins */
+  width: calc(var(--footer-content-width) * 0.9);
+  max-width: 100%;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 16.2px;
+  font-size: 12.6px;
+  line-height: 17.1px;
+  white-space: nowrap;
+}
+.link {
+  color: var(--color-footer-text);
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.support,
+.social {
+  display: flex;
+  align-items: center;
+  gap: 7.2px;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32.4px;
+  border-radius: 16.2px;
+  background: var(--color-footer-cta);
+  color: var(--color-footer-cta-text);
+  font-size: 14.4px;
+  line-height: 20.7px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.donate {
+  width: 93.6px;
+}
+.store {
+  width: 82.8px;
+}
+.cta:hover {
+  filter: brightness(1.06);
+}
+.socialLink {
+  display: grid;
+  place-items: center;
+  width: 34.2px;
+  height: 34.2px;
+  border-radius: 17.1px;
+}
+.socialLink img {
+  display: block;
+}
+.facebook {
+  background: var(--color-social-facebook);
+}
+.instagram {
+  background: var(--color-social-instagram);
+}
+.bluesky {
+  background: var(--color-social-bluesky);
+}
+.divider {
+  border: 0;
+  height: 1px;
+  margin: 0;
+  background: var(--color-footer-divider);
+}
+.credits {
+  font-size: 12.6px;
+  line-height: 18px;
+  color: var(--color-footer-text-muted);
+  white-space: nowrap;
+}
+.strong {
+  font-weight: var(--weight-semibold);
+  color: #fff;
+  text-decoration: none;
+}
+.strong:hover {
+  text-decoration: underline;
+}
+.sep {
+  padding: 0 1.1em;
+}
+.language {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5.4px;
+  width: 99px;
+  height: 28.8px;
+  border: 1px solid var(--color-footer-control-border);
+  border-radius: 5.4px;
+  background: var(--color-footer-control-bg);
+  font-size: 12.6px;
+  line-height: 18px;
+  color: var(--color-footer-text);
+}
+.globe {
+  padding: 1.3px;
+  box-sizing: border-box;
+}
+/* Focus ring visible on the grey footer */
+.footer a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* ---------- tablet ---------- */
+.footer {
+  padding-left: clamp(24px, 8vw, 120px);
+  padding-right: clamp(24px, 8vw, 120px);
+}
+.row,
+.links {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}

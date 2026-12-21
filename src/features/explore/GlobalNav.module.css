@@ -1,0 +1,138 @@
+.nav {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  height: var(--nav-height);
+  padding: 0 calc(var(--page-gutter) / 2); /* 24px, lines up with the content's right edge */
+  background: #fff;
+  border-bottom: 1px solid var(--color-surface-quiet);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.wordmark {
+  font-size: 28px; /* up from 24px (Steph, 2026-12-21) */
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.5px;
+  color: var(--color-text);
+}
+.i {
+  color: #74ac00;
+}
+.proto {
+  font-size: var(--text-micro);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  background: var(--color-surface-quiet);
+  border-radius: 4px;
+  padding: 3px 5px;
+}
+.sections {
+  display: flex;
+  gap: 23px;
+}
+.section {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 61px;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -3px;
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+.section:hover {
+  color: var(--color-text);
+}
+.section[data-active="true"] {
+  color: var(--color-text-accent);
+  font-weight: var(--weight-semibold);
+  border-bottom-color: var(--color-accent);
+}
+.spacer {
+  flex: 1;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 202px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-quiet);
+  color: var(--color-text-muted);
+}
+.search:focus-within {
+  box-shadow: var(--focus-ring);
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  outline: none;
+  font-size: var(--text-body);
+  box-shadow: none;
+}
+.search input::placeholder {
+  color: var(--color-text-muted);
+}
+.upload:hover {
+  background: var(--color-cta-hover);
+}
+.upload {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  background: var(--color-cta);
+  color: #fff;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+}
+
+/* ---------- tablet (Steph, 2026-12-21: usable down to a 10-inch tablet) ---------- */
+.section {
+  white-space: nowrap;
+}
+.search {
+  flex: 0 1 202px;
+  min-width: 120px;
+}
+@media (max-width: 1100px) {
+  .proto {
+    display: none;
+  }
+  .nav {
+    gap: 16px;
+  }
+  .sections {
+    gap: 16px;
+  }
+}
+@media (max-width: 900px) {
+  .uploadText {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .upload {
+    padding: 0 10px;
+  }
+}

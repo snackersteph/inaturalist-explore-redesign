@@ -1,0 +1,128 @@
+.switch {
+  gap: 3px;
+}
+
+.fixture {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 8px calc(var(--page-gutter) / 2);
+  background: var(--color-warning-tint);
+  color: var(--color-warning-text);
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+  border-bottom: 1px solid #ead9b0;
+}
+.fixtureRetry {
+  margin-left: 8px;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-chip);
+  background: transparent;
+  color: inherit;
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  padding: 3px 8px;
+}
+
+.credit {
+  font-size: var(--text-micro);
+  line-height: 12px;
+  color: var(--color-text-muted);
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 10px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+  box-shadow: var(--shadow-sm);
+}
+.legendTitle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+}
+.legendInfo {
+  display: inline-grid;
+  place-items: center;
+  width: 12px;
+  height: 12px;
+  border: 1.2px solid var(--color-text-muted);
+  border-radius: 50%;
+  font-size: 8px;
+  color: var(--color-text-muted);
+  font-weight: var(--weight-semibold);
+}
+.legendItems {
+  display: flex;
+  gap: 13px;
+}
+.legendItems li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+.sw {
+  display: inline-block;
+  flex: none;
+}
+.swBoundary {
+  width: 12px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--color-boundary-fill);
+  border: 1px solid var(--color-boundary-stroke);
+}
+.swDraft {
+  width: 12px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--color-draft-key);
+  border: 1px dashed var(--color-draft-stroke);
+}
+.swDensity {
+  width: 20px;
+  height: 8px;
+  background: linear-gradient(90deg, #c9d8cf 0 33%, #8fb19c 33% 66%, #286047 66%);
+}
+.swPhoto {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  background: #fff;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px var(--color-border-control);
+}
+.swDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+.swSelected {
+  width: 14px;
+  height: 14px;
+  background: var(--marker-selected-star) center / contain no-repeat;
+}
+.swPoints {
+  /* iNaturalist points tiles (zoomed in): small dots, lighter than the page-record dots. */
+  width: 14px;
+  height: 8px;
+  background: radial-gradient(circle, #3f7a5c 1.6px, transparent 2px) 0 0 / 5px 4px;
+}
+
+/* Legend rows wrap when the map is narrow (tablet). */
+.legendItems {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
