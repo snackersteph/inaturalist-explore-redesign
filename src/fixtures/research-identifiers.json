@@ -1,0 +1,76 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations/identifiers?taxon_id=20978&place_id=14&d1=2020-01-01&d2=2025-12-31&quality_grade=research&captive=false&photos=true&verifiable=true&spam=false&per_page=7&fields=(observation_count%3A!t%2Cspecies_count%3A!t%2Ccount%3A!t%2Cuser%3A(id%3A!t%2Clogin%3A!t%2Cname%3A!t%2Cicon_url%3A!t))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:46.751Z",
+  "status": 200,
+  "response": {
+    "total_results": 6192,
+    "page": 1,
+    "per_page": 7,
+    "results": [
+      {
+        "count": 28362,
+        "user": {
+          "id": 1341402,
+          "login": "cnddb_brian",
+          "name": "Brian A.",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1341402/medium.jpeg?1728017373"
+        }
+      },
+      {
+        "count": 28291,
+        "user": {
+          "id": 3010130,
+          "login": "antye",
+          "name": "Anthony Ye",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/3010130/medium.jpg?1719799681"
+        }
+      },
+      {
+        "count": 25710,
+        "user": {
+          "id": 209572,
+          "login": "truthseqr",
+          "name": "Anne Parsons",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/209572/medium.jpg?1491681286"
+        }
+      },
+      {
+        "count": 17022,
+        "user": {
+          "id": 1870340,
+          "login": "benjaminmb",
+          "name": "Benjamin Monod-Broca",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1870340/medium.jpg?1627035865"
+        }
+      },
+      {
+        "count": 15860,
+        "user": {
+          "id": 741608,
+          "login": "alexb0000",
+          "name": "",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/741608/medium.jpg?1572755402"
+        }
+      },
+      {
+        "count": 15234,
+        "user": {
+          "id": 6619906,
+          "login": "molsdon",
+          "name": "Max Olson",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/6619906/7250132d370c0cf017552cbdb06a985c-medium.jpg?1757449806"
+        }
+      },
+      {
+        "count": 14931,
+        "user": {
+          "id": 121203,
+          "login": "tenthousandhz",
+          "name": "Daniel Palmer",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/121203/f91eab4eda7841f95ac9c9ee509328e2-medium.jpg?1791057315"
+        }
+      }
+    ]
+  }
+}

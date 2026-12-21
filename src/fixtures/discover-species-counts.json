@@ -1,0 +1,214 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations/species_counts?taxon_id=47157&place_id=68542&month=3,4,5,6&captive=false&photos=true&verifiable=true&spam=false&per_page=6&fields=(count%3A!t%2Ctaxon%3A(id%3A!t%2Cname%3A!t%2Crank%3A!t%2Crank_level%3A!t%2Cpreferred_common_name%3A!t%2Ciconic_taxon_name%3A!t%2Cancestor_ids%3A!t%2Cdefault_photo%3A(square_url%3A!t%2Cmedium_url%3A!t%2Cattribution%3A!t%2Clicense_code%3A!t)))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:32.978Z",
+  "status": 200,
+  "response": {
+    "total_results": 263,
+    "page": 1,
+    "per_page": 6,
+    "results": [
+      {
+        "count": 271,
+        "taxon": {
+          "id": 67560,
+          "name": "Adelpha californica",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "California Sister",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            134171,
+            134175,
+            48661,
+            67560
+          ],
+          "default_photo": {
+            "id": 952,
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/952/square.jpg",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/952/medium.jpg",
+            "attribution": "(c) randomtruth, some rights reserved (CC BY-NC-SA)",
+            "license_code": "cc-by-nc-sa"
+          }
+        }
+      },
+      {
+        "count": 199,
+        "taxon": {
+          "id": 84792,
+          "name": "Lophocampa argentata",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Silver-spotted Tiger Moth",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47607,
+            121850,
+            47606,
+            82089,
+            82113,
+            67692,
+            84792
+          ],
+          "default_photo": {
+            "id": 44069322,
+            "square_url": "https://static.inaturalist.org/photos/44069322/square.jpg",
+            "medium_url": "https://static.inaturalist.org/photos/44069322/medium.jpg",
+            "attribution": "(c) Owen Ridgen, all rights reserved, uploaded by Owen Ridgen",
+            "license_code": null
+          }
+        }
+      },
+      {
+        "count": 197,
+        "taxon": {
+          "id": 55521,
+          "name": "Papilio eurymedon",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Pale Swallowtail",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47223,
+            49973,
+            207785,
+            47225,
+            545186,
+            55521
+          ],
+          "default_photo": {
+            "id": 19451846,
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19451846/square.jpg",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19451846/medium.jpg",
+            "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+            "license_code": "cc-by-nc"
+          }
+        }
+      },
+      {
+        "count": 190,
+        "taxon": {
+          "id": 52484,
+          "name": "Celastrina echo",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Echo Azure",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47923,
+            58558,
+            125833,
+            522671,
+            52485,
+            52484
+          ],
+          "default_photo": {
+            "id": 182618709,
+            "square_url": "https://static.inaturalist.org/photos/182618709/square.jpeg",
+            "medium_url": "https://static.inaturalist.org/photos/182618709/medium.jpeg",
+            "attribution": "(c) Juan Carlos Garcia Morales, all rights reserved, uploaded by Juan Carlos Garcia Morales",
+            "license_code": null
+          }
+        }
+      },
+      {
+        "count": 144,
+        "taxon": {
+          "id": 50892,
+          "name": "Euphydryas chalcedona",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Variable Checkerspot",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            202067,
+            130316,
+            50896,
+            50892
+          ],
+          "default_photo": {
+            "id": 45781313,
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45781313/square.jpeg",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45781313/medium.jpeg",
+            "attribution": "(c) photojuls, some rights reserved (CC BY-NC)",
+            "license_code": "cc-by-nc"
+          }
+        }
+      },
+      {
+        "count": 137,
+        "taxon": {
+          "id": 49920,
+          "name": "Nymphalis californica",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "California Tortoiseshell",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            202067,
+            202066,
+            49921,
+            49920
+          ],
+          "default_photo": {
+            "id": 2041,
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2041/square.jpg",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2041/medium.jpg",
+            "attribution": "(c) Lauren Sobkoviak, some rights reserved (CC BY-NC-ND)",
+            "license_code": "cc-by-nc-nd"
+          }
+        }
+      }
+    ]
+  }
+}

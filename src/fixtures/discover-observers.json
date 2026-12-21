@@ -1,0 +1,63 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations/observers?taxon_id=47157&place_id=68542&month=3,4,5,6&captive=false&photos=true&verifiable=true&spam=false&per_page=5&fields=(observation_count%3A!t%2Cspecies_count%3A!t%2Ccount%3A!t%2Cuser%3A(id%3A!t%2Clogin%3A!t%2Cname%3A!t%2Cicon_url%3A!t))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:35.352Z",
+  "status": 200,
+  "response": {
+    "total_results": 1225,
+    "page": 1,
+    "per_page": 5,
+    "results": [
+      {
+        "observation_count": 281,
+        "species_count": 50,
+        "user": {
+          "id": 8172,
+          "login": "bethpratt1",
+          "name": "Beth Pratt",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/8172/medium.jpg?1615014326"
+        }
+      },
+      {
+        "observation_count": 62,
+        "species_count": 34,
+        "user": {
+          "id": 722569,
+          "login": "aerisc",
+          "name": "Aeris Clarkson",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/722569/medium.jpg?1680476627"
+        }
+      },
+      {
+        "observation_count": 58,
+        "species_count": 28,
+        "user": {
+          "id": 2585824,
+          "login": "tvl",
+          "name": "",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/2585824/medium.jpg?1630303604"
+        }
+      },
+      {
+        "observation_count": 55,
+        "species_count": 28,
+        "user": {
+          "id": 3093646,
+          "login": "reptipods",
+          "name": "Kuoni W",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/3093646/b122c0145dfa59a672a33a7db069e3a8-medium.jpeg?1785723944"
+        }
+      },
+      {
+        "observation_count": 55,
+        "species_count": 29,
+        "user": {
+          "id": 1678940,
+          "login": "rachelleaf",
+          "name": "Rachel Lee Harper",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1678940/1f4025da549f9d80342e989fd220779c-medium.jpg?1782321855"
+        }
+      }
+    ]
+  }
+}

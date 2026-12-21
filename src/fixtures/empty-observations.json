@@ -1,0 +1,12 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations?taxon_id=47157&place_id=68542&month=1&captive=false&photos=true&sounds=true&verifiable=true&spam=false&order_by=observed_on&order=desc&per_page=6&fields=(id%3A!t%2Cuuid%3A!t%2Curi%3A!t%2Cobserved_on%3A!t%2Ctime_observed_at%3A!t%2Ccreated_at%3A!t%2Cquality_grade%3A!t%2Cgeoprivacy%3A!t%2Ctaxon_geoprivacy%3A!t%2Cobscured%3A!t%2Clocation%3A!t%2Cmappable%3A!t%2Cplace_guess%3A!t%2Cpositional_accuracy%3A!t%2Cpublic_positional_accuracy%3A!t%2Clicense_code%3A!t%2Ccommunity_taxon_id%3A!t%2Cidentifications_count%3A!t%2Ccomments_count%3A!t%2Ccaptive%3A!t%2Cphotos%3A(id%3A!t%2Curl%3A!t%2Clicense_code%3A!t%2Cattribution%3A!t%2Coriginal_dimensions%3Aall)%2Csounds%3A(id%3A!t%2Clicense_code%3A!t%2Cattribution%3A!t)%2Ctaxon%3A(id%3A!t%2Cname%3A!t%2Crank%3A!t%2Crank_level%3A!t%2Cpreferred_common_name%3A!t%2Ciconic_taxon_name%3A!t%2Cancestor_ids%3A!t)%2Cuser%3A(id%3A!t%2Clogin%3A!t%2Cname%3A!t%2Cicon_url%3A!t))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:50.884Z",
+  "status": 200,
+  "response": {
+    "total_results": 0,
+    "page": 1,
+    "per_page": 6,
+    "results": []
+  }
+}

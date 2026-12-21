@@ -1,0 +1,83 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations/observers?taxon_id=20978&place_id=14&d1=2020-01-01&d2=2025-12-31&quality_grade=research&captive=false&photos=true&verifiable=true&spam=false&per_page=7&fields=(observation_count%3A!t%2Cspecies_count%3A!t%2Ccount%3A!t%2Cuser%3A(id%3A!t%2Clogin%3A!t%2Cname%3A!t%2Cicon_url%3A!t))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:44.517Z",
+  "status": 200,
+  "response": {
+    "total_results": 28096,
+    "page": 1,
+    "per_page": 7,
+    "results": [
+      {
+        "observation_count": 15824,
+        "species_count": 20,
+        "user": {
+          "id": 34038,
+          "login": "merav",
+          "name": "Merav Vonshak",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/34038/medium.jpg?1475545763"
+        }
+      },
+      {
+        "observation_count": 3171,
+        "species_count": 17,
+        "user": {
+          "id": 26610,
+          "login": "anudibranchmom",
+          "name": "Robin Gwen Agarwal",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/26610/medium.jpg?1671561224"
+        }
+      },
+      {
+        "observation_count": 2356,
+        "species_count": 9,
+        "user": {
+          "id": 60643,
+          "login": "newtpatrol",
+          "name": "Stacie Wolny",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/60643/medium.jpg?1475589455"
+        }
+      },
+      {
+        "observation_count": 2284,
+        "species_count": 7,
+        "user": {
+          "id": 10557,
+          "login": "molly2",
+          "name": "Molly Sandomire",
+          "icon_url": null
+        }
+      },
+      {
+        "observation_count": 1801,
+        "species_count": 8,
+        "user": {
+          "id": 744632,
+          "login": "christyne57",
+          "name": "Christyne Davidian",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/744632/medium.jpg?1673937851"
+        }
+      },
+      {
+        "observation_count": 1719,
+        "species_count": 4,
+        "user": {
+          "id": 762409,
+          "login": "karangattu",
+          "name": "",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/762409/medium.jpg?1519096189"
+        }
+      },
+      {
+        "observation_count": 1598,
+        "species_count": 11,
+        "user": {
+          "id": 2729386,
+          "login": "brandont91311",
+          "name": "Brandon Troth",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/2729386/medium.jpg?1668045253"
+        }
+      }
+    ]
+  }
+}

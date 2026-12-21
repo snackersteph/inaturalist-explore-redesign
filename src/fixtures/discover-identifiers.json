@@ -1,0 +1,58 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations/identifiers?taxon_id=47157&place_id=68542&month=3,4,5,6&captive=false&photos=true&verifiable=true&spam=false&per_page=5&fields=(observation_count%3A!t%2Cspecies_count%3A!t%2Ccount%3A!t%2Cuser%3A(id%3A!t%2Clogin%3A!t%2Cname%3A!t%2Cicon_url%3A!t))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:37.521Z",
+  "status": 200,
+  "response": {
+    "total_results": 494,
+    "page": 1,
+    "per_page": 5,
+    "results": [
+      {
+        "count": 543,
+        "user": {
+          "id": 1743320,
+          "login": "stomlins701",
+          "name": "",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1743320/dab3196d9a4e5391e4415efe7d0f4993-medium.jpeg?1786333091"
+        }
+      },
+      {
+        "count": 484,
+        "user": {
+          "id": 1786169,
+          "login": "akk2",
+          "name": "",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1786169/medium.jpg?1558770284"
+        }
+      },
+      {
+        "count": 346,
+        "user": {
+          "id": 635506,
+          "login": "fabien_condamine",
+          "name": "Fabien L. Condamine",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/635506/4be2705e4e54ee7b1791e305fbbe4131-medium.jpeg?1755466044"
+        }
+      },
+      {
+        "count": 284,
+        "user": {
+          "id": 2585824,
+          "login": "tvl",
+          "name": "",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/2585824/medium.jpg?1630303604"
+        }
+      },
+      {
+        "count": 191,
+        "user": {
+          "id": 4058168,
+          "login": "klorenzen",
+          "name": "Kenneth Lorenzen",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/4058168/234ad9244d7d4574144bb8846a6b31c7-medium.jpg?1781555077"
+        }
+      }
+    ]
+  }
+}

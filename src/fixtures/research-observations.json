@@ -1,0 +1,528 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations?taxon_id=20978&place_id=14&d1=2020-01-01&d2=2025-12-31&quality_grade=research&captive=false&photos=true&verifiable=true&spam=false&order_by=observed_on&order=desc&per_page=8&fields=(id%3A!t%2Cuuid%3A!t%2Curi%3A!t%2Cobserved_on%3A!t%2Ctime_observed_at%3A!t%2Ccreated_at%3A!t%2Cquality_grade%3A!t%2Cgeoprivacy%3A!t%2Ctaxon_geoprivacy%3A!t%2Cobscured%3A!t%2Clocation%3A!t%2Cmappable%3A!t%2Cplace_guess%3A!t%2Cpositional_accuracy%3A!t%2Cpublic_positional_accuracy%3A!t%2Clicense_code%3A!t%2Ccommunity_taxon_id%3A!t%2Cidentifications_count%3A!t%2Ccomments_count%3A!t%2Ccaptive%3A!t%2Cphotos%3A(id%3A!t%2Curl%3A!t%2Clicense_code%3A!t%2Cattribution%3A!t%2Coriginal_dimensions%3Aall)%2Csounds%3A(id%3A!t%2Clicense_code%3A!t%2Cattribution%3A!t)%2Ctaxon%3A(id%3A!t%2Cname%3A!t%2Crank%3A!t%2Crank_level%3A!t%2Cpreferred_common_name%3A!t%2Ciconic_taxon_name%3A!t%2Cancestor_ids%3A!t)%2Cuser%3A(id%3A!t%2Clogin%3A!t%2Cname%3A!t%2Cicon_url%3A!t))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:39.856Z",
+  "status": 200,
+  "response": {
+    "total_results": 199167,
+    "page": 1,
+    "per_page": 8,
+    "results": [
+      {
+        "uuid": "42f9bffb-967c-4b30-83d9-5d1f6ad9ce96",
+        "id": 333239744,
+        "uri": "https://www.inaturalist.org/observations/333239744",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:58:30-08:00",
+        "created_at": "2026-01-02T19:06:30-08:00",
+        "quality_grade": "research",
+        "geoprivacy": "obscured",
+        "taxon_geoprivacy": "open",
+        "obscured": true,
+        "location": "36.9995799992,-121.8139293864",
+        "mappable": true,
+        "place_guess": "California, US",
+        "positional_accuracy": 92,
+        "public_positional_accuracy": 28476,
+        "license_code": "cc-by",
+        "community_taxon_id": 27250,
+        "identifications_count": 1,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 604954249,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604954249/square.jpg",
+            "license_code": "cc-by",
+            "attribution": "(c) Parsa Fard, some rights reserved (CC BY)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1536
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 27250,
+          "name": "Ensatina eschscholtzii",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Ensatina",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26909,
+            787551,
+            27248,
+            27250
+          ]
+        },
+        "user": {
+          "id": 1125668,
+          "login": "wildlife_adventures",
+          "name": "Parsa Fard",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1125668/82e2199b1cc4534f2f87c823e5d8297c-medium.jpg?1747539924"
+        }
+      },
+      {
+        "uuid": "cbb56d8b-e1fd-4c90-bc2b-06a2541fc611",
+        "id": 333086708,
+        "uri": "https://www.inaturalist.org/observations/333086708",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:58:11-08:00",
+        "created_at": "2026-01-01T17:30:26-08:00",
+        "quality_grade": "research",
+        "geoprivacy": "obscured",
+        "taxon_geoprivacy": "obscured",
+        "obscured": true,
+        "location": "36.8899307112,-121.85861164",
+        "mappable": true,
+        "place_guess": "California, US",
+        "positional_accuracy": 4314,
+        "public_positional_accuracy": 28476,
+        "license_code": "cc-by",
+        "community_taxon_id": 196977,
+        "identifications_count": 1,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 604644308,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604644308/square.jpg",
+            "license_code": "cc-by",
+            "attribution": "(c) Parsa Fard, some rights reserved (CC BY)",
+            "original_dimensions": {
+              "height": 1365,
+              "width": 2048
+            }
+          },
+          {
+            "id": 604644338,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604644338/square.jpg",
+            "license_code": "cc-by",
+            "attribution": "(c) Parsa Fard, some rights reserved (CC BY)",
+            "original_dimensions": {
+              "height": 1365,
+              "width": 2048
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 196977,
+          "name": "Ambystoma macrodactylum croceum",
+          "rank": "subspecies",
+          "rank_level": 5,
+          "preferred_common_name": "Santa Cruz Long-toed Salamander",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26720,
+            26721,
+            26754,
+            196977
+          ]
+        },
+        "user": {
+          "id": 1125668,
+          "login": "wildlife_adventures",
+          "name": "Parsa Fard",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1125668/82e2199b1cc4534f2f87c823e5d8297c-medium.jpg?1747539924"
+        }
+      },
+      {
+        "uuid": "5dd83b38-8bc9-4434-9122-56c728fa9120",
+        "id": 416272464,
+        "uri": "https://www.inaturalist.org/observations/416272464",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:57:15-08:00",
+        "created_at": "2026-11-21T22:25:35-08:00",
+        "quality_grade": "research",
+        "geoprivacy": null,
+        "taxon_geoprivacy": null,
+        "obscured": false,
+        "location": "34.1272805,-118.3172133333",
+        "mappable": true,
+        "place_guess": "N Beachwood Dr, Los Angeles, CA, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 4,
+        "license_code": null,
+        "community_taxon_id": 64970,
+        "identifications_count": 2,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 766605786,
+            "url": "https://static.inaturalist.org/photos/766605786/square.jpg",
+            "license_code": null,
+            "attribution": "(c) Kristen Vaurio, all rights reserved",
+            "original_dimensions": {
+              "height": 1536,
+              "width": 2048
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 64970,
+          "name": "Anaxyrus boreas",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Western Toad",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            20979,
+            21359,
+            64747,
+            64970
+          ]
+        },
+        "user": {
+          "id": 1962518,
+          "login": "kristenvaurio",
+          "name": "Kristen Vaurio",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1962518/medium.jpeg?1562534566"
+        }
+      },
+      {
+        "uuid": "16763847-0366-4880-bfda-dc9b9c8abaf9",
+        "id": 333239836,
+        "uri": "https://www.inaturalist.org/observations/333239836",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:54:33-08:00",
+        "created_at": "2026-01-02T19:07:14-08:00",
+        "quality_grade": "research",
+        "geoprivacy": "obscured",
+        "taxon_geoprivacy": "obscured",
+        "obscured": true,
+        "location": "36.8358605927,-121.9652968989",
+        "mappable": true,
+        "place_guess": "California, US",
+        "positional_accuracy": 47,
+        "public_positional_accuracy": 28476,
+        "license_code": "cc-by",
+        "community_taxon_id": 196977,
+        "identifications_count": 2,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 604954430,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604954430/square.jpg",
+            "license_code": "cc-by",
+            "attribution": "(c) Parsa Fard, some rights reserved (CC BY)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1536
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 196977,
+          "name": "Ambystoma macrodactylum croceum",
+          "rank": "subspecies",
+          "rank_level": 5,
+          "preferred_common_name": "Santa Cruz Long-toed Salamander",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26720,
+            26721,
+            26754,
+            196977
+          ]
+        },
+        "user": {
+          "id": 1125668,
+          "login": "wildlife_adventures",
+          "name": "Parsa Fard",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1125668/82e2199b1cc4534f2f87c823e5d8297c-medium.jpg?1747539924"
+        }
+      },
+      {
+        "uuid": "15c95916-0721-4692-bbaa-90de18a94807",
+        "id": 333239882,
+        "uri": "https://www.inaturalist.org/observations/333239882",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:40:17-08:00",
+        "created_at": "2026-01-02T19:07:57-08:00",
+        "quality_grade": "research",
+        "geoprivacy": "obscured",
+        "taxon_geoprivacy": "open",
+        "obscured": true,
+        "location": "36.813834581,-121.869574638",
+        "mappable": true,
+        "place_guess": "California, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 28476,
+        "license_code": "cc-by",
+        "community_taxon_id": 27427,
+        "identifications_count": 2,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 604954585,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604954585/square.jpg",
+            "license_code": "cc-by",
+            "attribution": "(c) Parsa Fard, some rights reserved (CC BY)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1536
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 27427,
+          "name": "Aneides lugubris",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Arboreal Salamander",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26909,
+            787551,
+            27422,
+            27427
+          ]
+        },
+        "user": {
+          "id": 1125668,
+          "login": "wildlife_adventures",
+          "name": "Parsa Fard",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1125668/82e2199b1cc4534f2f87c823e5d8297c-medium.jpg?1747539924"
+        }
+      },
+      {
+        "uuid": "905221c6-ab99-4952-8c1c-ea20bf5feed9",
+        "id": 333239926,
+        "uri": "https://www.inaturalist.org/observations/333239926",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:38:43-08:00",
+        "created_at": "2026-01-02T19:08:25-08:00",
+        "quality_grade": "research",
+        "geoprivacy": "obscured",
+        "taxon_geoprivacy": "open",
+        "obscured": true,
+        "location": "36.9298246732,-121.9869738711",
+        "mappable": true,
+        "place_guess": "California, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 28476,
+        "license_code": "cc-by",
+        "community_taxon_id": 24259,
+        "identifications_count": 1,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 604954661,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604954661/square.jpg",
+            "license_code": "cc-by",
+            "attribution": "(c) Parsa Fard, some rights reserved (CC BY)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1536
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 24259,
+          "name": "Pseudacris regilla",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Pacific chorus frog",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            20979,
+            1658175,
+            24253,
+            24259
+          ]
+        },
+        "user": {
+          "id": 1125668,
+          "login": "wildlife_adventures",
+          "name": "Parsa Fard",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/1125668/82e2199b1cc4534f2f87c823e5d8297c-medium.jpg?1747539924"
+        }
+      },
+      {
+        "uuid": "c44c912e-e964-43f8-b4f5-99c7cd6752a4",
+        "id": 332983961,
+        "uri": "https://www.inaturalist.org/observations/332983961",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:32:03-08:00",
+        "created_at": "2026-01-01T01:15:58-08:00",
+        "quality_grade": "research",
+        "geoprivacy": null,
+        "taxon_geoprivacy": "open",
+        "obscured": false,
+        "location": "34.217595,-118.1522361667",
+        "mappable": true,
+        "place_guess": "Angeles National Forest, Altadena, CA, US",
+        "positional_accuracy": 5,
+        "public_positional_accuracy": 5,
+        "license_code": "cc-by-nc",
+        "community_taxon_id": 27474,
+        "identifications_count": 3,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 604432616,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604432616/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) chihuahua_witness, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1152
+            }
+          },
+          {
+            "id": 604432630,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604432630/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) chihuahua_witness, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1152
+            }
+          },
+          {
+            "id": 604432644,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604432644/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) chihuahua_witness, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1152
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 27474,
+          "name": "Batrachoseps nigriventris",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Black-bellied Slender Salamander",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26909,
+            787564,
+            27444,
+            27474
+          ]
+        },
+        "user": {
+          "id": 3371909,
+          "login": "chihuahua_witness",
+          "name": null,
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/3371909/medium.jpg?1676824473"
+        }
+      },
+      {
+        "uuid": "b5e7c02a-fe66-4f47-92d8-c7a20282e4a8",
+        "id": 332979729,
+        "uri": "https://www.inaturalist.org/observations/332979729",
+        "observed_on": "2025-12-31",
+        "time_observed_at": "2025-12-31T22:32:03-08:00",
+        "created_at": "2026-01-01T00:07:12-08:00",
+        "quality_grade": "research",
+        "geoprivacy": null,
+        "taxon_geoprivacy": "open",
+        "obscured": false,
+        "location": "36.7778333333,-121.7255083333",
+        "mappable": true,
+        "place_guess": "Trefoil Pl, Salinas, CA, US",
+        "positional_accuracy": 8,
+        "public_positional_accuracy": 8,
+        "license_code": "cc-by-nc",
+        "community_taxon_id": 24259,
+        "identifications_count": 1,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 604424039,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604424039/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) Audrey R., some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 1536,
+              "width": 2048
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 24259,
+          "name": "Pseudacris regilla",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Pacific chorus frog",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            20979,
+            1658175,
+            24253,
+            24259
+          ]
+        },
+        "user": {
+          "id": 6512868,
+          "login": "band_tailed_pigeon_enjoyer",
+          "name": "Audrey R.",
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/6512868/medium.jpg?1719941142"
+        }
+      }
+    ]
+  }
+}

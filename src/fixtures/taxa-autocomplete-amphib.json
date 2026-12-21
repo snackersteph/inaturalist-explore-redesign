@@ -1,0 +1,283 @@
+{
+  "request_url": "https://api.inaturalist.org/v1/taxa/autocomplete?q=Amphib&per_page=5",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:49:00Z",
+  "status": 200,
+  "response": {
+    "total_results": 321,
+    "page": 1,
+    "per_page": 5,
+    "results": [
+      {
+        "id": 20978,
+        "rank": "class",
+        "rank_level": 50,
+        "iconic_taxon_id": 20978,
+        "ancestor_ids": [
+          48460,
+          1,
+          2,
+          355675,
+          20978
+        ],
+        "is_active": true,
+        "name": "Amphibia",
+        "parent_id": 355675,
+        "ancestry": "48460/1/2/355675",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 257327849,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Plana Baptiste, some rights reserved (CC BY-NC), uploaded by Plana Baptiste",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257327849/square.jpg",
+          "original_dimensions": {
+            "height": 1365,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "Plana Baptiste",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257327849/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257327849/medium.jpg"
+        },
+        "taxon_changes_count": 0,
+        "taxon_schemes_count": 2,
+        "observations_count": 4938345,
+        "flag_counts": {
+          "resolved": 3,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": 8997,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Amphibian",
+        "complete_rank": "species",
+        "matched_term": "Amphibia",
+        "iconic_taxon_name": "Amphibia",
+        "preferred_common_name": "Amphibians"
+      },
+      {
+        "id": 797578,
+        "rank": "subfamily",
+        "rank_level": 27,
+        "iconic_taxon_id": 26036,
+        "ancestor_ids": [
+          48460,
+          1,
+          2,
+          355675,
+          26036,
+          26172,
+          85552,
+          1563907,
+          1567778,
+          31096,
+          797578
+        ],
+        "is_active": true,
+        "name": "Amphibolurinae",
+        "parent_id": 31096,
+        "ancestry": "48460/1/2/355675/26036/26172/85552/1563907/1567778/31096",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 1888249,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) remiphoto47, some rights reserved (CC BY-NC)",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1888249/square.jpg",
+          "original_dimensions": {
+            "height": 2008,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "remiphoto47",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1888249/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1888249/medium.jpg"
+        },
+        "taxon_changes_count": 0,
+        "taxon_schemes_count": 0,
+        "observations_count": 92517,
+        "flag_counts": {
+          "resolved": 0,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": 137,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Amphibolurinae",
+        "complete_rank": "subspecies",
+        "matched_term": "Amphibolurinae",
+        "iconic_taxon_name": "Reptilia",
+        "preferred_common_name": "Bearded Dragons, Water Dragons, and Allies"
+      },
+      {
+        "id": 143875,
+        "rank": "genus",
+        "rank_level": 20,
+        "iconic_taxon_id": 47158,
+        "ancestor_ids": [
+          48460,
+          1,
+          47120,
+          372739,
+          47158,
+          184884,
+          47201,
+          124417,
+          981280,
+          55593,
+          55594,
+          471867,
+          205775,
+          143875
+        ],
+        "is_active": true,
+        "name": "Amphibolips",
+        "parent_id": 205775,
+        "ancestry": "48460/1/47120/372739/47158/184884/47201/124417/981280/55593/55594/471867/205775",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 179396256,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Charley Eiseman, some rights reserved (CC BY-NC), uploaded by Charley Eiseman",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179396256/square.jpeg",
+          "original_dimensions": {
+            "height": 1536,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "Charley Eiseman",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179396256/square.jpeg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179396256/medium.jpeg"
+        },
+        "taxon_changes_count": 0,
+        "taxon_schemes_count": 1,
+        "observations_count": 57248,
+        "flag_counts": {
+          "resolved": 2,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Amphibolips",
+        "matched_term": "Amphibolips",
+        "iconic_taxon_name": "Insecta"
+      },
+      {
+        "id": 146186,
+        "rank": "species",
+        "rank_level": 10,
+        "iconic_taxon_id": 26036,
+        "ancestor_ids": [
+          48460,
+          1,
+          2,
+          355675,
+          26036,
+          26172,
+          85552,
+          1563907,
+          1567778,
+          31096,
+          797578,
+          145841,
+          146186
+        ],
+        "is_active": true,
+        "name": "Intellagama lesueurii",
+        "parent_id": 145841,
+        "ancestry": "48460/1/2/355675/26036/26172/85552/1563907/1567778/31096/797578/145841",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 1888249,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) remiphoto47, some rights reserved (CC BY-NC)",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1888249/square.jpg",
+          "original_dimensions": {
+            "height": 2008,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "remiphoto47",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1888249/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1888249/medium.jpg"
+        },
+        "taxon_changes_count": 1,
+        "taxon_schemes_count": 3,
+        "observations_count": 35362,
+        "flag_counts": {
+          "resolved": 1,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": 2299,
+        "complete_species_count": null,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Australian_water_dragon",
+        "complete_rank": "subspecies",
+        "matched_term": "Amphibolurus heterurus",
+        "iconic_taxon_name": "Reptilia",
+        "preferred_common_name": "Australian Water Dragon"
+      },
+      {
+        "id": 135271,
+        "rank": "species",
+        "rank_level": 10,
+        "iconic_taxon_id": 47158,
+        "ancestor_ids": [
+          48460,
+          1,
+          47120,
+          372739,
+          47158,
+          184884,
+          47201,
+          124417,
+          981280,
+          55593,
+          55594,
+          471867,
+          205775,
+          143875,
+          135271
+        ],
+        "is_active": true,
+        "name": "Amphibolips confluenta",
+        "parent_id": 143875,
+        "ancestry": "48460/1/47120/372739/47158/184884/47201/124417/981280/55593/55594/471867/205775/143875",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 57922024,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Jeremy Collison, some rights reserved (CC BY-NC), uploaded by Jeremy Collison",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57922024/square.jpeg",
+          "original_dimensions": {
+            "height": 1537,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "Jeremy Collison",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57922024/square.jpeg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57922024/medium.jpeg"
+        },
+        "taxon_changes_count": 0,
+        "taxon_schemes_count": 1,
+        "observations_count": 14702,
+        "flag_counts": {
+          "resolved": 0,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Amphibolips_confluenta",
+        "matched_term": "Amphibolips confluenta",
+        "iconic_taxon_name": "Insecta",
+        "preferred_common_name": "Spongy Oak Apple Gall Wasp"
+      }
+    ]
+  }
+}

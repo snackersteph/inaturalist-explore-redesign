@@ -1,0 +1,399 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations?taxon_id=47157&place_id=68542&month=3,4,5,6&captive=false&photos=true&verifiable=true&spam=false&order_by=observed_on&order=desc&per_page=6&fields=(id%3A!t%2Cuuid%3A!t%2Curi%3A!t%2Cobserved_on%3A!t%2Ctime_observed_at%3A!t%2Ccreated_at%3A!t%2Cquality_grade%3A!t%2Cgeoprivacy%3A!t%2Ctaxon_geoprivacy%3A!t%2Cobscured%3A!t%2Clocation%3A!t%2Cmappable%3A!t%2Cplace_guess%3A!t%2Cpositional_accuracy%3A!t%2Cpublic_positional_accuracy%3A!t%2Clicense_code%3A!t%2Ccommunity_taxon_id%3A!t%2Cidentifications_count%3A!t%2Ccomments_count%3A!t%2Ccaptive%3A!t%2Cphotos%3A(id%3A!t%2Curl%3A!t%2Clicense_code%3A!t%2Cattribution%3A!t%2Coriginal_dimensions%3Aall)%2Csounds%3A(id%3A!t%2Clicense_code%3A!t%2Cattribution%3A!t)%2Ctaxon%3A(id%3A!t%2Cname%3A!t%2Crank%3A!t%2Crank_level%3A!t%2Cpreferred_common_name%3A!t%2Ciconic_taxon_name%3A!t%2Cancestor_ids%3A!t)%2Cuser%3A(id%3A!t%2Clogin%3A!t%2Cname%3A!t%2Cicon_url%3A!t))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:30.822Z",
+  "status": 200,
+  "response": {
+    "total_results": 3790,
+    "page": 1,
+    "per_page": 6,
+    "results": [
+      {
+        "uuid": "94cbe008-8d7c-470b-9162-0bb70ea9455b",
+        "id": 377551887,
+        "uri": "https://www.inaturalist.org/observations/377551887",
+        "observed_on": "2026-06-30",
+        "time_observed_at": "2026-06-30T15:09:02-07:00",
+        "created_at": "2026-07-02T14:23:02-07:00",
+        "quality_grade": "research",
+        "geoprivacy": null,
+        "taxon_geoprivacy": "open",
+        "obscured": false,
+        "location": "37.9064312521,-119.3827407314",
+        "mappable": true,
+        "place_guess": "Groveland, CA, US",
+        "positional_accuracy": 4360,
+        "public_positional_accuracy": 4360,
+        "license_code": null,
+        "community_taxon_id": 51097,
+        "identifications_count": 2,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 690431395,
+            "url": "https://static.inaturalist.org/photos/690431395/square.jpg",
+            "license_code": null,
+            "attribution": "(c) S Z, all rights reserved",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1536
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 51097,
+          "name": "Papilio zelicaon",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Anise Swallowtail",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47223,
+            49973,
+            207785,
+            47225,
+            545183,
+            51097
+          ]
+        },
+        "user": {
+          "id": 8839940,
+          "login": "sherz",
+          "name": "S Z",
+          "icon_url": null
+        }
+      },
+      {
+        "uuid": "a1d854ce-a83a-4d22-abf4-0a7662088443",
+        "id": 377019617,
+        "uri": "https://www.inaturalist.org/observations/377019617",
+        "observed_on": "2026-06-30",
+        "time_observed_at": "2026-06-30T12:50:16-07:00",
+        "created_at": "2026-06-30T18:31:43-07:00",
+        "quality_grade": "needs_id",
+        "geoprivacy": null,
+        "taxon_geoprivacy": "open",
+        "obscured": false,
+        "location": "37.5150333333,-119.60225",
+        "mappable": true,
+        "place_guess": "Yosemite National Park, Mariposa County, US-CA, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 4,
+        "license_code": "cc-by-nc",
+        "community_taxon_id": 52485,
+        "identifications_count": 1,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 689400963,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689400963/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) bshah73, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 1402,
+              "width": 1052
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 52484,
+          "name": "Celastrina echo",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Echo Azure",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47923,
+            58558,
+            125833,
+            522671,
+            52485,
+            52484
+          ]
+        },
+        "user": {
+          "id": 6574314,
+          "login": "bshah73",
+          "name": null,
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/6574314/medium.jpg?1678834211"
+        }
+      },
+      {
+        "uuid": "ad0ecf26-037f-4a36-9c2f-707b50e3905b",
+        "id": 377019745,
+        "uri": "https://www.inaturalist.org/observations/377019745",
+        "observed_on": "2026-06-30",
+        "time_observed_at": "2026-06-30T12:20:40-07:00",
+        "created_at": "2026-06-30T18:32:19-07:00",
+        "quality_grade": "research",
+        "geoprivacy": null,
+        "taxon_geoprivacy": null,
+        "obscured": false,
+        "location": "37.51833,-119.60022",
+        "mappable": true,
+        "place_guess": "Yosemite National Park, Mariposa County, US-CA, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 4,
+        "license_code": "cc-by-nc",
+        "community_taxon_id": 1021509,
+        "identifications_count": 1,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 689401182,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689401182/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) bshah73, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1536
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 1021509,
+          "name": "Junonia grisea",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Gray Buckeye",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            202067,
+            202224,
+            48506,
+            1021509
+          ]
+        },
+        "user": {
+          "id": 6574314,
+          "login": "bshah73",
+          "name": null,
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/6574314/medium.jpg?1678834211"
+        }
+      },
+      {
+        "uuid": "82beb873-f7b7-457e-ae2b-dcd23ece4ac2",
+        "id": 377019761,
+        "uri": "https://www.inaturalist.org/observations/377019761",
+        "observed_on": "2026-06-30",
+        "time_observed_at": "2026-06-30T12:14:39-07:00",
+        "created_at": "2026-06-30T18:32:25-07:00",
+        "quality_grade": "needs_id",
+        "geoprivacy": null,
+        "taxon_geoprivacy": null,
+        "obscured": false,
+        "location": "37.5186716667,-119.6006866667",
+        "mappable": true,
+        "place_guess": "Yosemite National Park, Mariposa County, US-CA, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 4,
+        "license_code": "cc-by-nc",
+        "community_taxon_id": null,
+        "identifications_count": 0,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 689401228,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689401228/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) bshah73, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 1758,
+              "width": 1318
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 117372,
+          "name": "Erynnis pacuvius",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Pacuvius Duskywing",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47653,
+            51312,
+            320551,
+            47652,
+            117372
+          ]
+        },
+        "user": {
+          "id": 6574314,
+          "login": "bshah73",
+          "name": null,
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/6574314/medium.jpg?1678834211"
+        }
+      },
+      {
+        "uuid": "22c5ad12-2338-4de7-b872-a3971152192e",
+        "id": 377019779,
+        "uri": "https://www.inaturalist.org/observations/377019779",
+        "observed_on": "2026-06-30",
+        "time_observed_at": "2026-06-30T12:05:32-07:00",
+        "created_at": "2026-06-30T18:32:33-07:00",
+        "quality_grade": "needs_id",
+        "geoprivacy": null,
+        "taxon_geoprivacy": "open",
+        "obscured": false,
+        "location": "37.518875,-119.600845",
+        "mappable": true,
+        "place_guess": "Yosemite National Park, Mariposa County, US-CA, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 4,
+        "license_code": "cc-by-nc",
+        "community_taxon_id": null,
+        "identifications_count": 0,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 689401286,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689401286/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) bshah73, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 1392,
+              "width": 1044
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 59119,
+          "name": "Pontia protodice",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Checkered White",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            48508,
+            209720,
+            321384,
+            475032,
+            59122,
+            59119
+          ]
+        },
+        "user": {
+          "id": 6574314,
+          "login": "bshah73",
+          "name": null,
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/6574314/medium.jpg?1678834211"
+        }
+      },
+      {
+        "uuid": "d502f45f-7074-4db9-a534-b3a93ea6f406",
+        "id": 377019855,
+        "uri": "https://www.inaturalist.org/observations/377019855",
+        "observed_on": "2026-06-30",
+        "time_observed_at": "2026-06-30T11:45:08-07:00",
+        "created_at": "2026-06-30T18:32:52-07:00",
+        "quality_grade": "needs_id",
+        "geoprivacy": null,
+        "taxon_geoprivacy": null,
+        "obscured": false,
+        "location": "37.5161883333,-119.5971966667",
+        "mappable": true,
+        "place_guess": "Yosemite National Park, Mariposa County, US-CA, US",
+        "positional_accuracy": 4,
+        "public_positional_accuracy": 4,
+        "license_code": "cc-by-nc",
+        "community_taxon_id": null,
+        "identifications_count": 0,
+        "comments_count": 0,
+        "captive": false,
+        "photos": [
+          {
+            "id": 689401422,
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689401422/square.jpg",
+            "license_code": "cc-by-nc",
+            "attribution": "(c) bshah73, some rights reserved (CC BY-NC)",
+            "original_dimensions": {
+              "height": 2048,
+              "width": 1536
+            }
+          }
+        ],
+        "sounds": [],
+        "taxon": {
+          "id": 1117856,
+          "name": "Argynnis",
+          "rank": "genus",
+          "rank_level": 20,
+          "preferred_common_name": "Greater Fritillaries",
+          "iconic_taxon_name": "Insecta",
+          "ancestor_ids": [
+            48460,
+            1,
+            47120,
+            372739,
+            47158,
+            184884,
+            47157,
+            47224,
+            47922,
+            60854,
+            134168,
+            1117856
+          ]
+        },
+        "user": {
+          "id": 6574314,
+          "login": "bshah73",
+          "name": null,
+          "icon_url": "https://static.inaturalist.org/attachments/users/icons/6574314/medium.jpg?1678834211"
+        }
+      }
+    ]
+  }
+}

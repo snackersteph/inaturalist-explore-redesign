@@ -1,0 +1,250 @@
+{
+  "request_url": "https://api.inaturalist.org/v2/observations/species_counts?taxon_id=20978&place_id=14&d1=2020-01-01&d2=2025-12-31&quality_grade=research&captive=false&photos=true&verifiable=true&spam=false&per_page=8&fields=(count%3A!t%2Ctaxon%3A(id%3A!t%2Cname%3A!t%2Crank%3A!t%2Crank_level%3A!t%2Cpreferred_common_name%3A!t%2Ciconic_taxon_name%3A!t%2Cancestor_ids%3A!t%2Cdefault_photo%3A(square_url%3A!t%2Cmedium_url%3A!t%2Cattribution%3A!t%2Clicense_code%3A!t)))",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:52:42.159Z",
+  "status": 200,
+  "response": {
+    "total_results": 77,
+    "page": 1,
+    "per_page": 8,
+    "results": [
+      {
+        "count": 30858,
+        "taxon": {
+          "id": 24259,
+          "name": "Pseudacris regilla",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Pacific chorus frog",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            20979,
+            1658175,
+            24253,
+            24259
+          ],
+          "default_photo": {
+            "id": 173430494,
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173430494/square.jpg",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173430494/medium.jpg",
+            "attribution": "(c) Thomas Barbin, some rights reserved (CC BY-NC), uploaded by Thomas Barbin",
+            "license_code": "cc-by-nc"
+          }
+        }
+      },
+      {
+        "count": 28427,
+        "taxon": {
+          "id": 27818,
+          "name": "Taricha torosa",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "California Newt",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            27701,
+            787591,
+            27816,
+            27818
+          ],
+          "default_photo": {
+            "id": 354364279,
+            "square_url": "https://static.inaturalist.org/photos/354364279/square.jpg",
+            "medium_url": "https://static.inaturalist.org/photos/354364279/medium.jpg",
+            "attribution": "(c) Jake Scott, all rights reserved, uploaded by Jake Scott",
+            "license_code": null
+          }
+        }
+      },
+      {
+        "count": 19950,
+        "taxon": {
+          "id": 27459,
+          "name": "Batrachoseps attenuatus",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "California Slender Salamander",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26909,
+            787564,
+            27444,
+            27459
+          ],
+          "default_photo": {
+            "id": 354489557,
+            "square_url": "https://static.inaturalist.org/photos/354489557/square.jpg",
+            "medium_url": "https://static.inaturalist.org/photos/354489557/medium.jpg",
+            "attribution": "(c) Jake Scott, all rights reserved, uploaded by Jake Scott",
+            "license_code": null
+          }
+        }
+      },
+      {
+        "count": 15334,
+        "taxon": {
+          "id": 64970,
+          "name": "Anaxyrus boreas",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Western Toad",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            20979,
+            21359,
+            64747,
+            64970
+          ],
+          "default_photo": {
+            "id": 320653681,
+            "square_url": "https://static.inaturalist.org/photos/320653681/square.jpg",
+            "medium_url": "https://static.inaturalist.org/photos/320653681/medium.jpg",
+            "attribution": "(c) Jake Scott, all rights reserved, uploaded by Jake Scott",
+            "license_code": null
+          }
+        }
+      },
+      {
+        "count": 12897,
+        "taxon": {
+          "id": 27250,
+          "name": "Ensatina eschscholtzii",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Ensatina",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26909,
+            787551,
+            27248,
+            27250
+          ],
+          "default_photo": {
+            "id": 320656354,
+            "square_url": "https://static.inaturalist.org/photos/320656354/square.jpg",
+            "medium_url": "https://static.inaturalist.org/photos/320656354/medium.jpg",
+            "attribution": "(c) Jake Scott, all rights reserved, uploaded by Jake Scott",
+            "license_code": null
+          }
+        }
+      },
+      {
+        "count": 7294,
+        "taxon": {
+          "id": 27427,
+          "name": "Aneides lugubris",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Arboreal Salamander",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            26909,
+            787551,
+            27422,
+            27427
+          ],
+          "default_photo": {
+            "id": 12739619,
+            "square_url": "https://static.inaturalist.org/photos/12739619/square.jpg",
+            "medium_url": "https://static.inaturalist.org/photos/12739619/medium.jpg",
+            "attribution": "(c) Alice Abela, all rights reserved",
+            "license_code": null
+          }
+        }
+      },
+      {
+        "count": 7035,
+        "taxon": {
+          "id": 65979,
+          "name": "Lithobates catesbeianus",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "American Bullfrog",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            20979,
+            25473,
+            60340,
+            65979
+          ],
+          "default_photo": {
+            "id": 519633752,
+            "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519633752/square.jpg",
+            "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519633752/medium.jpg",
+            "attribution": "(c) Jag Athwal, some rights reserved (CC BY-NC), uploaded by Jag Athwal",
+            "license_code": "cc-by-nc"
+          }
+        }
+      },
+      {
+        "count": 6214,
+        "taxon": {
+          "id": 27826,
+          "name": "Taricha granulosa",
+          "rank": "species",
+          "rank_level": 10,
+          "preferred_common_name": "Rough-skinned Newt",
+          "iconic_taxon_name": "Amphibia",
+          "ancestor_ids": [
+            48460,
+            1,
+            2,
+            355675,
+            20978,
+            26718,
+            27701,
+            787591,
+            27816,
+            27826
+          ],
+          "default_photo": {
+            "id": 2631482,
+            "square_url": "https://static.inaturalist.org/photos/2631482/square.jpg",
+            "medium_url": "https://static.inaturalist.org/photos/2631482/medium.jpg",
+            "attribution": "(c) J.P. Lawrence, all rights reserved",
+            "license_code": null
+          }
+        }
+      }
+    ]
+  }
+}

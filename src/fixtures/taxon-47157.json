@@ -1,0 +1,3591 @@
+{
+  "request_url": "https://api.inaturalist.org/v1/taxa/47157",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:49:00Z",
+  "status": 200,
+  "response": {
+    "total_results": 1,
+    "page": 1,
+    "per_page": 30,
+    "results": [
+      {
+        "id": 47157,
+        "rank": "order",
+        "rank_level": 40,
+        "iconic_taxon_id": 47158,
+        "ancestor_ids": [
+          48460,
+          1,
+          47120,
+          372739,
+          47158,
+          184884
+        ],
+        "is_active": true,
+        "name": "Lepidoptera",
+        "parent_id": 184884,
+        "ancestry": "48460/1/47120/372739/47158/184884",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 36127,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+          "original_dimensions": {
+            "height": 1601,
+            "width": 1683
+          },
+          "flags": [],
+          "attribution_name": "Anita",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+        },
+        "taxon_changes_count": 5,
+        "taxon_schemes_count": 2,
+        "observations_count": 41794810,
+        "photos_locked": false,
+        "flag_counts": {
+          "resolved": 20,
+          "unresolved": 2
+        },
+        "current_synonymous_taxon_ids": null,
+        "taxon_photos": [
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 36127,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+              "original_dimensions": {
+                "height": 1601,
+                "width": 1683
+              },
+              "flags": [],
+              "native_page_url": "http://www.flickr.com/photos/61897811@N00/4807361596",
+              "native_photo_id": "4807361596",
+              "type": "LocalPhoto",
+              "attribution_name": "Anita",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 120454809,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Rocky Reviko, some rights reserved (CC BY-NC), uploaded by Rocky Reviko",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120454809/square.jpg",
+              "original_dimensions": {
+                "height": 1350,
+                "width": 1080
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "Rocky Reviko",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120454809/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120454809/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120454809/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120454809/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120454809/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 82659478,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Anubhav Agarwal, some rights reserved (CC BY-NC), uploaded by Anubhav Agarwal",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82659478/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1357
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "Anubhav Agarwal",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82659478/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82659478/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82659478/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82659478/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82659478/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 27200611,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Edward Perry IV, some rights reserved (CC BY-NC), uploaded by Edward Perry IV",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27200611/square.jpg",
+              "original_dimensions": {
+                "height": 1642,
+                "width": 2048
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "Edward Perry IV",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27200611/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27200611/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27200611/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27200611/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27200611/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 89173929,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) moths4ever, some rights reserved (CC BY-NC)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89173929/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1536
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "moths4ever",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89173929/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89173929/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89173929/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89173929/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89173929/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 6042158,
+              "license_code": null,
+              "attribution": "(c) Juan Carlos Garcia Morales, all rights reserved, uploaded by Juan Carlos Garcia Morales",
+              "url": "https://static.inaturalist.org/photos/6042158/square.jpeg",
+              "original_dimensions": {
+                "height": 1024,
+                "width": 1010
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "Juan Carlos Garcia Morales",
+              "square_url": "https://static.inaturalist.org/photos/6042158/square.jpeg",
+              "small_url": "https://static.inaturalist.org/photos/6042158/small.jpeg",
+              "medium_url": "https://static.inaturalist.org/photos/6042158/medium.jpeg",
+              "large_url": "https://static.inaturalist.org/photos/6042158/large.jpeg",
+              "original_url": "https://static.inaturalist.org/photos/6042158/original.jpeg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 63552976,
+              "license_code": "cc-by",
+              "attribution": "(c) Sunčana Bradley, some rights reserved (CC BY), uploaded by Sunčana Bradley",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/square.jpg",
+              "original_dimensions": {
+                "height": 1364,
+                "width": 2048
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "Sunčana Bradley",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 31013941,
+              "license_code": null,
+              "attribution": "(c) Bernardo Segura Silva, all rights reserved, uploaded by Bernardo Segura Silva",
+              "url": "https://static.inaturalist.org/photos/31013941/square.png",
+              "original_dimensions": {
+                "height": 933,
+                "width": 1584
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "Bernardo Segura Silva",
+              "square_url": "https://static.inaturalist.org/photos/31013941/square.png",
+              "small_url": "https://static.inaturalist.org/photos/31013941/small.png",
+              "medium_url": "https://static.inaturalist.org/photos/31013941/medium.png",
+              "large_url": "https://static.inaturalist.org/photos/31013941/large.png",
+              "original_url": "https://static.inaturalist.org/photos/31013941/original.png"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 594832157,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) gwentomologist, some rights reserved (CC BY-NC)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594832157/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1536
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "gwentomologist",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594832157/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594832157/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594832157/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594832157/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594832157/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          },
+          {
+            "taxon_id": 47157,
+            "photo": {
+              "id": 153009842,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Thomas Shahan, some rights reserved (CC BY-NC), uploaded by Thomas Shahan",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153009842/square.jpg",
+              "original_dimensions": {
+                "height": 1366,
+                "width": 2048
+              },
+              "flags": [],
+              "native_page_url": null,
+              "native_photo_id": null,
+              "type": "LocalPhoto",
+              "attribution_name": "Thomas Shahan",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153009842/square.jpg",
+              "small_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153009842/small.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153009842/medium.jpg",
+              "large_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153009842/large.jpg",
+              "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153009842/original.jpg"
+            },
+            "taxon": {
+              "id": 47157,
+              "rank": "order",
+              "rank_level": 40,
+              "iconic_taxon_id": 47158,
+              "ancestor_ids": [
+                48460,
+                1,
+                47120,
+                372739,
+                47158,
+                184884,
+                47157
+              ],
+              "is_active": true,
+              "name": "Lepidoptera",
+              "parent_id": 184884,
+              "ancestry": "48460/1/47120/372739/47158/184884",
+              "extinct": false,
+              "provisional": false,
+              "default_photo": {
+                "id": 36127,
+                "license_code": "cc-by-nc",
+                "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+                "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "original_dimensions": {
+                  "height": 1601,
+                  "width": 1683
+                },
+                "flags": [],
+                "attribution_name": "Anita",
+                "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+                "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+              },
+              "taxon_changes_count": 5,
+              "taxon_schemes_count": 2,
+              "observations_count": 41794810,
+              "photos_locked": false,
+              "flag_counts": {
+                "resolved": 20,
+                "unresolved": 2
+              },
+              "current_synonymous_taxon_ids": null,
+              "atlas_id": null,
+              "complete_species_count": null,
+              "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+              "iconic_taxon_name": "Insecta",
+              "preferred_common_name": "Butterflies and Moths"
+            }
+          }
+        ],
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Lepidoptera",
+        "iconic_taxon_name": "Insecta",
+        "preferred_common_name": "Butterflies and Moths",
+        "ancestors": [
+          {
+            "id": 1,
+            "rank": "kingdom",
+            "rank_level": 70,
+            "iconic_taxon_id": 1,
+            "ancestor_ids": [
+              48460,
+              1
+            ],
+            "is_active": true,
+            "name": "Animalia",
+            "parent_id": 48460,
+            "ancestry": "48460",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 80678745,
+              "license_code": "cc0",
+              "attribution": "no rights reserved, uploaded by Abhas Misraraj",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80678745/square.jpg",
+              "original_dimensions": {
+                "height": 2000,
+                "width": 2000
+              },
+              "flags": [],
+              "attribution_name": "Abhas Misraraj",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80678745/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80678745/medium.jpg"
+            },
+            "taxon_changes_count": 10,
+            "taxon_schemes_count": 2,
+            "observations_count": 208491443,
+            "flag_counts": {
+              "resolved": 16,
+              "unresolved": 1
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Animal",
+            "complete_rank": "order",
+            "iconic_taxon_name": "Animalia",
+            "preferred_common_name": "Animals"
+          },
+          {
+            "id": 47120,
+            "rank": "phylum",
+            "rank_level": 60,
+            "iconic_taxon_id": 1,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120
+            ],
+            "is_active": true,
+            "name": "Arthropoda",
+            "parent_id": 1,
+            "ancestry": "48460/1",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 294541916,
+              "license_code": null,
+              "attribution": "(c) peter_yeeles, all rights reserved",
+              "url": "https://static.inaturalist.org/photos/294541916/square.jpg",
+              "original_dimensions": {
+                "height": 1366,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "peter_yeeles",
+              "square_url": "https://static.inaturalist.org/photos/294541916/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/294541916/medium.jpg"
+            },
+            "taxon_changes_count": 2,
+            "taxon_schemes_count": 2,
+            "observations_count": 117656856,
+            "flag_counts": {
+              "resolved": 8,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Arthropod",
+            "complete_rank": "order",
+            "iconic_taxon_name": "Animalia",
+            "preferred_common_name": "Arthropods"
+          },
+          {
+            "id": 372739,
+            "rank": "subphylum",
+            "rank_level": 57,
+            "iconic_taxon_id": 1,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739
+            ],
+            "is_active": true,
+            "name": "Hexapoda",
+            "parent_id": 47120,
+            "ancestry": "48460/1/47120",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 59424799,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Damien Brouste, some rights reserved (CC BY-NC), uploaded by Damien Brouste",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59424799/square.jpg",
+              "original_dimensions": {
+                "height": 1366,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Damien Brouste",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59424799/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59424799/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 2,
+            "observations_count": 102334582,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Hexapoda",
+            "complete_rank": "order",
+            "iconic_taxon_name": "Animalia",
+            "preferred_common_name": "Hexapods"
+          },
+          {
+            "id": 47158,
+            "rank": "class",
+            "rank_level": 50,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158
+            ],
+            "is_active": true,
+            "name": "Insecta",
+            "parent_id": 372739,
+            "ancestry": "48460/1/47120/372739",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 18333696,
+              "license_code": "cc-by",
+              "attribution": "(c) TOUROULT Julien, some rights reserved (CC BY), uploaded by TOUROULT Julien",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18333696/square.jpeg",
+              "original_dimensions": {
+                "height": 1357,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "TOUROULT Julien",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18333696/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18333696/medium.jpeg"
+            },
+            "taxon_changes_count": 3,
+            "taxon_schemes_count": 2,
+            "observations_count": 102016132,
+            "flag_counts": {
+              "resolved": 54,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Insect",
+            "complete_rank": "order",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Insects"
+          },
+          {
+            "id": 184884,
+            "rank": "subclass",
+            "rank_level": 47,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884
+            ],
+            "is_active": true,
+            "name": "Pterygota",
+            "parent_id": 47158,
+            "ancestry": "48460/1/47120/372739/47158",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 14350736,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Denis Doucet, some rights reserved (CC BY-NC), uploaded by Denis Doucet",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14350736/square.jpg",
+              "original_dimensions": {
+                "height": 934,
+                "width": 915
+              },
+              "flags": [],
+              "attribution_name": "Denis Doucet",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14350736/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14350736/medium.jpg"
+            },
+            "taxon_changes_count": 4,
+            "taxon_schemes_count": 2,
+            "observations_count": 101592104,
+            "flag_counts": {
+              "resolved": 6,
+              "unresolved": 1
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Pterygota",
+            "complete_rank": "order",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Winged and Once-winged Insects"
+          }
+        ],
+        "children": [
+          {
+            "id": 47224,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              47224
+            ],
+            "is_active": true,
+            "name": "Papilionoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 252075801,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Fabriciodo, some rights reserved (CC BY-NC), uploaded by Fabriciodo",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252075801/square.jpg",
+              "original_dimensions": {
+                "height": 1365,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Fabriciodo",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252075801/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252075801/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 2,
+            "observations_count": 15050096,
+            "flag_counts": {
+              "resolved": 5,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Papilionoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Butterflies"
+          },
+          {
+            "id": 47607,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              47607
+            ],
+            "is_active": true,
+            "name": "Noctuoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 97909263,
+              "license_code": null,
+              "attribution": "(c) Julien Rouard - Dreamtime Nature Photography, all rights reserved, uploaded by Julien Rouard - Dreamtime Nature Photography",
+              "url": "https://static.inaturalist.org/photos/97909263/square.jpg",
+              "original_dimensions": {
+                "height": 1365,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Julien Rouard - Dreamtime Nature Photography",
+              "square_url": "https://static.inaturalist.org/photos/97909263/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/97909263/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 10405436,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Noctuoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Owlet Moths and Allies"
+          },
+          {
+            "id": 49531,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              49531
+            ],
+            "is_active": true,
+            "name": "Geometroidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 8802700,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Steven Easley, some rights reserved (CC BY-NC), uploaded by Steven Easley",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8802700/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1521
+              },
+              "flags": [],
+              "attribution_name": "Steven Easley",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8802700/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8802700/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 4871351,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Geometroidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Geometrid and Swallowtail Moths"
+          },
+          {
+            "id": 49682,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              49682
+            ],
+            "is_active": true,
+            "name": "Pyraloidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 7028128,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) batfish, some rights reserved (CC BY-NC), uploaded by batfish",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7028128/square.jpg",
+              "original_dimensions": {
+                "height": 1537,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "batfish",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7028128/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7028128/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 3239159,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Pyraloidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Pyralid and Crambid Snout Moths"
+          },
+          {
+            "id": 47214,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              47214
+            ],
+            "is_active": true,
+            "name": "Bombycoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 511292,
+              "license_code": null,
+              "attribution": "(c) Laura Habel, all rights reserved",
+              "url": "https://static.inaturalist.org/photos/511292/square.jpg",
+              "original_dimensions": {
+                "height": 1365,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Laura Habel",
+              "square_url": "https://static.inaturalist.org/photos/511292/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/511292/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 1933639,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Bombycoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Hawk, Sphinx, Silk, Emperor, and Allied Moths"
+          },
+          {
+            "id": 47156,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              47156
+            ],
+            "is_active": true,
+            "name": "Tortricoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 10899,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10899/square.jpg",
+              "original_dimensions": {
+                "height": 562,
+                "width": 507
+              },
+              "flags": [],
+              "attribution_name": "Anita",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10899/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10899/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 1320148,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Tortricidae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Tortricid Leafroller Moths and Allies"
+          },
+          {
+            "id": 55518,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              55518
+            ],
+            "is_active": true,
+            "name": "Gelechioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 82989,
+              "license_code": null,
+              "attribution": "(c) Roger C. Kendrick, all rights reserved",
+              "url": "https://static.inaturalist.org/photos/82989/square.jpg",
+              "original_dimensions": {
+                "height": 490,
+                "width": 800
+              },
+              "flags": [],
+              "attribution_name": "Roger C. Kendrick",
+              "square_url": "https://static.inaturalist.org/photos/82989/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/82989/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 2,
+            "observations_count": 1064351,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Gelechioidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Curved-horn Moths"
+          },
+          {
+            "id": 52029,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              52029
+            ],
+            "is_active": true,
+            "name": "Zygaenoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 13237193,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Simon Grove, some rights reserved (CC BY-NC), uploaded by Simon Grove",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13237193/square.jpg",
+              "original_dimensions": {
+                "height": 1449,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Simon Grove",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13237193/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13237193/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 491763,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Zygaenoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Flannel, Slug Caterpillar, Leaf Skeletonizer, and Allied Moths"
+          },
+          {
+            "id": 56583,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              56583
+            ],
+            "is_active": true,
+            "name": "Lasiocampoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 24474592,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) joannerusso, some rights reserved (CC BY-NC), uploaded by joannerusso",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24474592/square.jpeg",
+              "original_dimensions": {
+                "height": 1756,
+                "width": 1407
+              },
+              "flags": [],
+              "attribution_name": "joannerusso",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24474592/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24474592/medium.jpeg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 436369,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Lasiocampoidea",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 61414,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              61414
+            ],
+            "is_active": true,
+            "name": "Tineoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 10814311,
+              "license_code": "cc-by",
+              "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY), uploaded by Kostas Zontanos",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10814311/square.jpeg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1889
+              },
+              "flags": [],
+              "attribution_name": "Kostas Zontanos",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10814311/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10814311/medium.jpeg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 416730,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Tineoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Bagworms, Clothes Moths, and Allies"
+          },
+          {
+            "id": 53552,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              53552
+            ],
+            "is_active": true,
+            "name": "Yponomeutoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 27608259,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Lucas Rubio, some rights reserved (CC BY-NC), uploaded by Lucas Rubio",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27608259/square.jpg",
+              "original_dimensions": {
+                "height": 1186,
+                "width": 1575
+              },
+              "flags": [],
+              "attribution_name": "Lucas Rubio",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27608259/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27608259/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 277041,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Yponomeutoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Ermine Moths and Allies"
+          },
+          {
+            "id": 47405,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              47405
+            ],
+            "is_active": true,
+            "name": "Pterophoroidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 575975866,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Sławomir Pietrzyk, some rights reserved (CC BY-NC), uploaded by Sławomir Pietrzyk",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575975866/square.jpg",
+              "original_dimensions": {
+                "height": 1536,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Sławomir Pietrzyk",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575975866/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575975866/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 238671,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Pterophoridae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Plume Moths and Allies"
+          },
+          {
+            "id": 61352,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              61352
+            ],
+            "is_active": true,
+            "name": "Gracillarioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 9351866,
+              "license_code": null,
+              "attribution": "(c) David Beadle, all rights reserved, uploaded by David Beadle",
+              "url": "https://static.inaturalist.org/photos/9351866/square.jpg",
+              "original_dimensions": {
+                "height": 1402,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "David Beadle",
+              "square_url": "https://static.inaturalist.org/photos/9351866/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/9351866/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 220007,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Gracillarioidea",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 84429,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              84429
+            ],
+            "is_active": true,
+            "name": "Drepanoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 362840847,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) crazybirdy, some rights reserved (CC BY-NC), uploaded by crazybirdy",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362840847/square.jpeg",
+              "original_dimensions": {
+                "height": 1197,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "crazybirdy",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362840847/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362840847/medium.jpeg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 136767,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Drepanoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Hooktip Moths and Allies"
+          },
+          {
+            "id": 122746,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              122746
+            ],
+            "is_active": true,
+            "name": "Cossoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 30957047,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Jaunne-Marelize Van Tonder, some rights reserved (CC BY-NC), uploaded by Jaunne-Marelize Van Tonder",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30957047/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1072
+              },
+              "flags": [],
+              "attribution_name": "Jaunne-Marelize Van Tonder",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30957047/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30957047/medium.jpg"
+            },
+            "taxon_changes_count": 1,
+            "taxon_schemes_count": 1,
+            "observations_count": 100136,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Cossoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Carpenter, Leopard, Goat, and Allied Moths"
+          },
+          {
+            "id": 53784,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              53784
+            ],
+            "is_active": true,
+            "name": "Hepialoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 136508253,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Kutushev Radik, some rights reserved (CC BY-NC), uploaded by Kutushev Radik",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136508253/square.jpg",
+              "original_dimensions": {
+                "height": 1365,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Kutushev Radik",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136508253/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136508253/medium.jpg"
+            },
+            "taxon_changes_count": 1,
+            "taxon_schemes_count": 1,
+            "observations_count": 87072,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Hepialoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Ghost Moths and Swift Moths"
+          },
+          {
+            "id": 51269,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              51269
+            ],
+            "is_active": true,
+            "name": "Adeloidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 93999120,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) rbr20, some rights reserved (CC BY-NC), uploaded by rbr20",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93999120/square.jpeg",
+              "original_dimensions": {
+                "height": 1365,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "rbr20",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93999120/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93999120/medium.jpeg"
+            },
+            "taxon_changes_count": 1,
+            "taxon_schemes_count": 1,
+            "observations_count": 73758,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Adeloidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Fairy Moths and Allies"
+          },
+          {
+            "id": 176535,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              176535
+            ],
+            "is_active": true,
+            "name": "Nepticuloidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 23346681,
+              "license_code": "cc-by",
+              "attribution": "(c) Nick Block, some rights reserved (CC BY), uploaded by Nick Block",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23346681/square.jpeg",
+              "original_dimensions": {
+                "height": 724,
+                "width": 1200
+              },
+              "flags": [],
+              "attribution_name": "Nick Block",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23346681/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23346681/medium.jpeg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 63278,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Nepticuloidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Pygmy Leafminer Moths"
+          },
+          {
+            "id": 752400,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              752400
+            ],
+            "is_active": true,
+            "name": "Sesioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 64475198,
+              "license_code": null,
+              "attribution": "(c) David Beadle, all rights reserved, uploaded by David Beadle",
+              "url": "https://static.inaturalist.org/photos/64475198/square.jpg",
+              "original_dimensions": {
+                "height": 1536,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "David Beadle",
+              "square_url": "https://static.inaturalist.org/photos/64475198/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/64475198/medium.jpg"
+            },
+            "taxon_changes_count": 1,
+            "taxon_schemes_count": 0,
+            "observations_count": 59290,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Sesioidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Clearwing moths"
+          },
+          {
+            "id": 67431,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              67431
+            ],
+            "is_active": true,
+            "name": "Choreutoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 103943025,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Christopher Jonko, some rights reserved (CC BY-NC), uploaded by Christopher Jonko",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103943025/square.jpeg",
+              "original_dimensions": {
+                "height": 600,
+                "width": 800
+              },
+              "flags": [],
+              "attribution_name": "Christopher Jonko",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103943025/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103943025/medium.jpeg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 45186,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Choreutidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 82789,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              82789
+            ],
+            "is_active": true,
+            "name": "Thyridoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 132034181,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) onidiras-iNaturalist, some rights reserved (CC BY-NC), uploaded by onidiras-iNaturalist",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132034181/square.png",
+              "original_dimensions": {
+                "height": 768,
+                "width": 1024
+              },
+              "flags": [],
+              "attribution_name": "onidiras-iNaturalist",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132034181/square.png",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132034181/medium.png"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 32785,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Thyrididae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Picture-winged Leaf Moths"
+          },
+          {
+            "id": 48149,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              48149
+            ],
+            "is_active": true,
+            "name": "Alucitoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 63552976,
+              "license_code": "cc-by",
+              "attribution": "(c) Sunčana Bradley, some rights reserved (CC BY), uploaded by Sunčana Bradley",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/square.jpg",
+              "original_dimensions": {
+                "height": 1364,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Sunčana Bradley",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63552976/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 17247,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Alucitoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Many-plumed and False Plume moths"
+          },
+          {
+            "id": 244425,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              244425
+            ],
+            "is_active": true,
+            "name": "Tischerioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 363579,
+              "license_code": "cc-by-nc-sa",
+              "attribution": "(c) Jim Vargo at Moth Photographers Group, some rights reserved (CC BY-NC-SA)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363579/square.jpg",
+              "original_dimensions": {
+                "height": 225,
+                "width": 300
+              },
+              "flags": [],
+              "attribution_name": "Jim Vargo at Moth Photographers Group",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363579/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363579/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 13262,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Tischerioidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Trumpet Leafminer Moths"
+          },
+          {
+            "id": 1523923,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              1523923
+            ],
+            "is_active": true,
+            "name": "Carposinoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 3899976,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Victor W Fazio III, some rights reserved (CC BY-NC), uploaded by Victor W Fazio III",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3899976/square.JPG",
+              "original_dimensions": {
+                "height": 1450,
+                "width": 1616
+              },
+              "flags": [],
+              "attribution_name": "Victor W Fazio III",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3899976/square.JPG",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3899976/medium.JPG"
+            },
+            "taxon_changes_count": 1,
+            "taxon_schemes_count": 0,
+            "observations_count": 10986,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Carposinoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Fruitworm Moths"
+          },
+          {
+            "id": 119526,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              119526
+            ],
+            "is_active": true,
+            "name": "Mimallonoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 12833429,
+              "license_code": null,
+              "attribution": "(c) David Beadle, all rights reserved, uploaded by David Beadle",
+              "url": "https://static.inaturalist.org/photos/12833429/square.jpg",
+              "original_dimensions": {
+                "height": 1489,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "David Beadle",
+              "square_url": "https://static.inaturalist.org/photos/12833429/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/12833429/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 7854,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Mimallonoidea",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Sack-bearer Moths"
+          },
+          {
+            "id": 173647,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              173647
+            ],
+            "is_active": true,
+            "name": "Micropterigoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 258359932,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Damien Brouste, some rights reserved (CC BY-NC), uploaded by Damien Brouste",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258359932/square.jpg",
+              "original_dimensions": {
+                "height": 1365,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Damien Brouste",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258359932/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258359932/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 6089,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Micropterigidae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Mandibulate Archaic Moths"
+          },
+          {
+            "id": 121882,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              121882
+            ],
+            "is_active": true,
+            "name": "Calliduloidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 111758436,
+              "license_code": null,
+              "attribution": "(c) c_hutton, all rights reserved, uploaded by c_hutton",
+              "url": "https://static.inaturalist.org/photos/111758436/square.jpg",
+              "original_dimensions": {
+                "height": 1365,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "c_hutton",
+              "square_url": "https://static.inaturalist.org/photos/111758436/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/111758436/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 4624,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Callidulidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 202663,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              202663
+            ],
+            "is_active": true,
+            "name": "Hyblaeoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 362208,
+              "license_code": "cc-by-nc-sa",
+              "attribution": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC-SA)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362208/square.jpg",
+              "original_dimensions": {
+                "height": 1366,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Vijay Anand Ismavel",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362208/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362208/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 4106,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Hyblaeidae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Teak Moths"
+          },
+          {
+            "id": 173581,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              173581
+            ],
+            "is_active": true,
+            "name": "Eriocranioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 1076415,
+              "license_code": "cc-by-nc-sa",
+              "attribution": "(c) Jenn Forman Orth, some rights reserved (CC BY-NC-SA)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1076415/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1200
+              },
+              "flags": [],
+              "attribution_name": "Jenn Forman Orth",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1076415/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1076415/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 3500,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Eriocraniidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 52009,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              52009
+            ],
+            "is_active": true,
+            "name": "Immoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 8702854,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Young Chan, some rights reserved (CC BY-NC), uploaded by Young Chan",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8702854/square.jpg",
+              "original_dimensions": {
+                "height": 1417,
+                "width": 1417
+              },
+              "flags": [],
+              "attribution_name": "Young Chan",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8702854/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8702854/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 3224,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Immidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 173636,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              173636
+            ],
+            "is_active": true,
+            "name": "Epermenioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 2852702,
+              "license_code": "cc-by-nc-sa",
+              "attribution": "(c) Ilona L, some rights reserved (CC BY-NC-SA)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2852702/square.jpg",
+              "original_dimensions": {
+                "height": 546,
+                "width": 727
+              },
+              "flags": [],
+              "attribution_name": "Ilona L",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2852702/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2852702/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 2582,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Epermeniidae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Fringe-tufted Moths"
+          },
+          {
+            "id": 345533,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              345533
+            ],
+            "is_active": true,
+            "name": "Schreckensteinioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 712054,
+              "license_code": "cc-by-nc-sa",
+              "attribution": "(c) Ilona L, some rights reserved (CC BY-NC-SA)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712054/square.jpg",
+              "original_dimensions": {
+                "height": 772,
+                "width": 579
+              },
+              "flags": [],
+              "attribution_name": "Ilona L",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712054/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712054/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 2209,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Schreckensteiniidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 417188,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              417188
+            ],
+            "is_active": true,
+            "name": "Urodoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 1998973,
+              "license_code": null,
+              "attribution": "(c) Timothy Reichard, all rights reserved, uploaded by Timothy Reichard",
+              "url": "https://static.inaturalist.org/photos/1998973/square.jpg",
+              "original_dimensions": {
+                "height": 1438,
+                "width": 1438
+              },
+              "flags": [],
+              "attribution_name": "Timothy Reichard",
+              "square_url": "https://static.inaturalist.org/photos/1998973/square.jpg",
+              "medium_url": "https://static.inaturalist.org/photos/1998973/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 1971,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Urodidae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "False Burnet Moths"
+          },
+          {
+            "id": 417180,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              417180
+            ],
+            "is_active": true,
+            "name": "Galacticoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 216844506,
+              "license_code": "cc-by-sa",
+              "attribution": "(c) NC Moth Project, some rights reserved (CC BY-SA), uploaded by NC Moth Project",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216844506/square.jpg",
+              "original_dimensions": {
+                "height": 913,
+                "width": 913
+              },
+              "flags": [],
+              "attribution_name": "NC Moth Project",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216844506/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216844506/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 1655,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Galacticidae",
+            "iconic_taxon_name": "Insecta",
+            "preferred_common_name": "Galacticoid Moths"
+          },
+          {
+            "id": 1605745,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              1605745
+            ],
+            "is_active": true,
+            "name": "Heliocosmoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 54782453,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Steve Lofthouse, some rights reserved (CC BY-NC), uploaded by Steve Lofthouse",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54782453/square.jpeg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1939
+              },
+              "flags": [],
+              "attribution_name": "Steve Lofthouse",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54782453/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54782453/medium.jpeg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 663,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": null,
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 1427754,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              1427754
+            ],
+            "is_active": true,
+            "name": "Douglasioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 60966370,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Vladimir Bryukhov, some rights reserved (CC BY-NC), uploaded by Vladimir Bryukhov",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60966370/square.jpg",
+              "original_dimensions": {
+                "height": 867,
+                "width": 1156
+              },
+              "flags": [],
+              "attribution_name": "Vladimir Bryukhov",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60966370/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60966370/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 442,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": null,
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 526833,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              526833
+            ],
+            "is_active": true,
+            "name": "Palaephatoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 12360018,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Nicholas John Fisher, some rights reserved (CC BY-NC), uploaded by Nicholas John Fisher",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12360018/square.jpg",
+              "original_dimensions": {
+                "height": 1040,
+                "width": 1800
+              },
+              "flags": [],
+              "attribution_name": "Nicholas John Fisher",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12360018/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12360018/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 274,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Palaephatidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 479874,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              479874
+            ],
+            "is_active": true,
+            "name": "Mnesarchaeoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 20956228,
+              "license_code": "pd",
+              "attribution": "Neville Hudson, no known copyright restrictions (public domain)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20956228/square.jpg",
+              "original_dimensions": {
+                "height": 629,
+                "width": 839
+              },
+              "flags": [],
+              "attribution_name": "Neville Hudson",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20956228/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20956228/medium.jpg"
+            },
+            "taxon_changes_count": 1,
+            "taxon_schemes_count": 1,
+            "observations_count": 236,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Mnesarchaea",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 736085,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              736085
+            ],
+            "is_active": true,
+            "name": "Neopseustoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 40313935,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Max Hsieh(雁子), some rights reserved (CC BY-NC), uploaded by Max Hsieh(雁子)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40313935/square.jpeg",
+              "original_dimensions": {
+                "height": 1152,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "Max Hsieh(雁子)",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40313935/square.jpeg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40313935/medium.jpeg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 163,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Neopseustidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 981683,
+            "rank": "family",
+            "rank_level": 30,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              981683
+            ],
+            "is_active": true,
+            "name": "Millieriidae",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 67239704,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Desiree Saxe, some rights reserved (CC BY-NC), uploaded by Desiree Saxe",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67239704/square.jpg",
+              "original_dimensions": {
+                "height": 942,
+                "width": 750
+              },
+              "flags": [],
+              "attribution_name": "Desiree Saxe",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67239704/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67239704/medium.jpg"
+            },
+            "taxon_changes_count": 1,
+            "taxon_schemes_count": 1,
+            "observations_count": 50,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Millieriidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 453155,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              453155
+            ],
+            "is_active": true,
+            "name": "Acanthopteroctetoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 516899809,
+              "license_code": "cc-by-nc-nd",
+              "attribution": "(c) Keir Morse, alguns direitos reservados (CC BY-NC-ND), carregado por Keir Morse",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516899809/square.jpg",
+              "original_dimensions": {
+                "height": 1923,
+                "width": 1586
+              },
+              "flags": [],
+              "attribution_name": "Keir Morse",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516899809/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516899809/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 30,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Acanthopteroctetidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 874769,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              874769
+            ],
+            "is_active": true,
+            "name": "Andesianoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 575728316,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) Aart Broekema, some rights reserved (CC BY-NC), uploaded by Aart Broekema",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575728316/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1926
+              },
+              "flags": [],
+              "attribution_name": "Aart Broekema",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575728316/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575728316/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 6,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Andesiana",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 1008068,
+            "rank": "family",
+            "rank_level": 30,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              1008068
+            ],
+            "is_active": true,
+            "name": "Aenigmatineidae",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 631941475,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) daymoth, some rights reserved (CC BY-NC), uploaded by daymoth",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631941475/square.jpg",
+              "original_dimensions": {
+                "height": 2048,
+                "width": 1459
+              },
+              "flags": [],
+              "attribution_name": "daymoth",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631941475/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631941475/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 6,
+            "flag_counts": {
+              "resolved": 2,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Aenigmatineidae",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 479726,
+            "rank": "genus",
+            "rank_level": 20,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              479726
+            ],
+            "is_active": true,
+            "name": "Podiasa",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 108661188,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) David Jeffrey Ringer, some rights reserved (CC BY-NC), uploaded by David Jeffrey Ringer",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108661188/square.jpg",
+              "original_dimensions": {
+                "height": 1536,
+                "width": 2048
+              },
+              "flags": [],
+              "attribution_name": "David Jeffrey Ringer",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108661188/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108661188/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 5,
+            "flag_counts": {
+              "resolved": 1,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Podiasa",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 625199,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              625199
+            ],
+            "is_active": true,
+            "name": "Heterobathmioidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 168449517,
+              "license_code": "cc-by-nc-sa",
+              "attribution": "(c) Claudio Maureira, some rights reserved (CC BY-NC-SA), uploaded by Claudio Maureira",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168449517/square.jpg",
+              "original_dimensions": {
+                "height": 900,
+                "width": 1200
+              },
+              "flags": [],
+              "attribution_name": "Claudio Maureira",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168449517/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168449517/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 5,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Heterobathmia",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 477520,
+            "rank": "genus",
+            "rank_level": 20,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              477520
+            ],
+            "is_active": true,
+            "name": "Pliniaca",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 198242437,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) cjackson, some rights reserved (CC BY-NC), uploaded by cjackson",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198242437/square.jpg",
+              "original_dimensions": {
+                "height": 601,
+                "width": 938
+              },
+              "flags": [],
+              "attribution_name": "cjackson",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198242437/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198242437/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 1,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": null,
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 752426,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              752426
+            ],
+            "is_active": true,
+            "name": "Lophocoronoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 195881472,
+              "license_code": "cc-by-nc",
+              "attribution": "(c) daymoth, some rights reserved (CC BY-NC), uploaded by daymoth",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195881472/square.jpg",
+              "original_dimensions": {
+                "height": 1170,
+                "width": 1439
+              },
+              "flags": [],
+              "attribution_name": "daymoth",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195881472/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195881472/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 1,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Lophocoronoidea",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 930065,
+            "rank": "genus",
+            "rank_level": 20,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              930065
+            ],
+            "is_active": true,
+            "name": "Eulyonetia",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": null,
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 0,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "https://en.wikipedia.org/wiki/Eulyonetia",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 479873,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              479873
+            ],
+            "is_active": true,
+            "name": "Agathiphagoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 562946884,
+              "license_code": "cc-by",
+              "attribution": "(c) \nCBG Photography Group, Centre for Biodiversity Genomics, some rights reserved (CC BY)",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562946884/square.jpg",
+              "original_dimensions": {
+                "height": 480,
+                "width": 640
+              },
+              "flags": [],
+              "attribution_name": "\nCBG Photography Group, Centre for Biodiversity Genomics",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562946884/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562946884/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 1,
+            "observations_count": 0,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Agathiphaga",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 752423,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              752423
+            ],
+            "is_active": true,
+            "name": "Simaethistoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": null,
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 0,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Simaethistoidea",
+            "iconic_taxon_name": "Insecta"
+          },
+          {
+            "id": 752419,
+            "rank": "superfamily",
+            "rank_level": 33,
+            "iconic_taxon_id": 47158,
+            "ancestor_ids": [
+              48460,
+              1,
+              47120,
+              372739,
+              47158,
+              184884,
+              47157,
+              752419
+            ],
+            "is_active": true,
+            "name": "Whalleyanoidea",
+            "parent_id": 47157,
+            "ancestry": "48460/1/47120/372739/47158/184884/47157",
+            "extinct": false,
+            "provisional": false,
+            "default_photo": {
+              "id": 481514014,
+              "license_code": "cc0",
+              "attribution": "no rights reserved, uploaded by Andreas Manz",
+              "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481514014/square.jpg",
+              "original_dimensions": {
+                "height": 592,
+                "width": 858
+              },
+              "flags": [],
+              "attribution_name": "Andreas Manz",
+              "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481514014/square.jpg",
+              "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481514014/medium.jpg"
+            },
+            "taxon_changes_count": 0,
+            "taxon_schemes_count": 0,
+            "observations_count": 0,
+            "flag_counts": {
+              "resolved": 0,
+              "unresolved": 0
+            },
+            "current_synonymous_taxon_ids": null,
+            "atlas_id": null,
+            "complete_species_count": null,
+            "wikipedia_url": "http://en.wikipedia.org/wiki/Whalleyana",
+            "iconic_taxon_name": "Insecta"
+          }
+        ],
+        "conservation_statuses": [],
+        "listed_taxa_count": 6,
+        "listed_taxa": [
+          {
+            "id": 14755935,
+            "taxon_id": 47157,
+            "establishment_means": "native",
+            "place": {
+              "id": 97394,
+              "name": "North America",
+              "display_name": "North America",
+              "admin_level": -10,
+              "ancestor_place_ids": [
+                97394
+              ]
+            },
+            "list": {
+              "id": 313169,
+              "title": "North America Check List"
+            }
+          },
+          {
+            "id": 3634859,
+            "taxon_id": 47157,
+            "establishment_means": "native",
+            "place": {
+              "id": 6744,
+              "name": "Australia",
+              "display_name": "Australia",
+              "admin_level": 0,
+              "ancestor_place_ids": [
+                97393,
+                6744
+              ]
+            },
+            "list": {
+              "id": 7060,
+              "title": "Australia Check List"
+            }
+          },
+          {
+            "id": 50722968,
+            "taxon_id": 47157,
+            "establishment_means": "native",
+            "place": {
+              "id": 52,
+              "name": "Utah",
+              "display_name": "Utah, US",
+              "admin_level": 10,
+              "ancestor_place_ids": [
+                97394,
+                1,
+                52
+              ]
+            },
+            "list": {
+              "id": 350,
+              "title": "Utah Check List"
+            }
+          },
+          {
+            "id": 23174665,
+            "taxon_id": 47157,
+            "establishment_means": "native",
+            "place": {
+              "id": 128329,
+              "name": "Auckland Isthmus",
+              "display_name": "Auckland Isthmus, NZ",
+              "admin_level": null,
+              "ancestor_place_ids": [
+                97393,
+                6803,
+                108679,
+                128329
+              ]
+            },
+            "list": {
+              "id": 1265139,
+              "title": "Auckland Isthmus Check List"
+            }
+          },
+          {
+            "id": 95350775,
+            "taxon_id": 47157,
+            "establishment_means": "native",
+            "place": {
+              "id": 124395,
+              "name": "Blockhouse Bay",
+              "display_name": "Blockhouse Bay, Auckland",
+              "admin_level": null,
+              "ancestor_place_ids": [
+                97393,
+                6803,
+                8345,
+                124395
+              ]
+            },
+            "list": {
+              "id": 928949,
+              "title": "Blockhouse Bay Check List"
+            }
+          },
+          {
+            "id": 13388478,
+            "taxon_id": 47157,
+            "establishment_means": "native",
+            "place": {
+              "id": 91170,
+              "name": "NEW ZEALAND AK",
+              "display_name": "NEW ZEALAND AK, NZ",
+              "admin_level": null,
+              "ancestor_place_ids": [
+                97393,
+                6803,
+                91170
+              ]
+            },
+            "list": {
+              "id": 248905,
+              "title": "NEW ZEALAND AK Check List"
+            }
+          }
+        ],
+        "wikipedia_summary": "<b>Lepidoptera</b> (/ˌlɛpɪˈdɒptərə/ <i title=\"English pronunciation respelling\">lep-i-DOP-tər-ə</i>) is an order of insects that includes butterflies and moths (both are called <b>lepidopterans</b>). About 180,000 species of the Lepidoptera are described, in 126 families and 46 superfamilies, 10% of the total described species of living organisms. It is one of the most widespread and widely recognizable insect orders in the world. The Lepidoptera show many variations of the basic body structure that have evolved to gain advantages in lifestyle...",
+        "vision": false
+      }
+    ]
+  }
+}

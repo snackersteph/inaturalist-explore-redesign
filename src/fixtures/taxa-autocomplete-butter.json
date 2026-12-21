@@ -1,0 +1,260 @@
+{
+  "request_url": "https://api.inaturalist.org/v1/taxa/autocomplete?q=Butter&per_page=5",
+  "method": "GET",
+  "retrieved_at": "2026-12-21T04:49:00Z",
+  "status": 200,
+  "response": {
+    "total_results": 1109,
+    "page": 1,
+    "per_page": 5,
+    "results": [
+      {
+        "id": 47157,
+        "rank": "order",
+        "rank_level": 40,
+        "iconic_taxon_id": 47158,
+        "ancestor_ids": [
+          48460,
+          1,
+          47120,
+          372739,
+          47158,
+          184884,
+          47157
+        ],
+        "is_active": true,
+        "name": "Lepidoptera",
+        "parent_id": 184884,
+        "ancestry": "48460/1/47120/372739/47158/184884",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 36127,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+          "original_dimensions": {
+            "height": 1601,
+            "width": 1683
+          },
+          "flags": [],
+          "attribution_name": "Anita",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36127/medium.jpg"
+        },
+        "taxon_changes_count": 5,
+        "taxon_schemes_count": 2,
+        "observations_count": 41794810,
+        "flag_counts": {
+          "resolved": 20,
+          "unresolved": 2
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Lepidoptera",
+        "matched_term": "Butterflies and Moths",
+        "iconic_taxon_name": "Insecta",
+        "preferred_common_name": "Butterflies and Moths"
+      },
+      {
+        "id": 47224,
+        "rank": "superfamily",
+        "rank_level": 33,
+        "iconic_taxon_id": 47158,
+        "ancestor_ids": [
+          48460,
+          1,
+          47120,
+          372739,
+          47158,
+          184884,
+          47157,
+          47224
+        ],
+        "is_active": true,
+        "name": "Papilionoidea",
+        "parent_id": 47157,
+        "ancestry": "48460/1/47120/372739/47158/184884/47157",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 252075801,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Fabriciodo, some rights reserved (CC BY-NC), uploaded by Fabriciodo",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252075801/square.jpg",
+          "original_dimensions": {
+            "height": 1365,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "Fabriciodo",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252075801/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252075801/medium.jpg"
+        },
+        "taxon_changes_count": 0,
+        "taxon_schemes_count": 2,
+        "observations_count": 15050096,
+        "flag_counts": {
+          "resolved": 5,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Papilionoidea",
+        "matched_term": "Butterflies",
+        "iconic_taxon_name": "Insecta",
+        "preferred_common_name": "Butterflies"
+      },
+      {
+        "id": 47922,
+        "rank": "family",
+        "rank_level": 30,
+        "iconic_taxon_id": 47158,
+        "ancestor_ids": [
+          48460,
+          1,
+          47120,
+          372739,
+          47158,
+          184884,
+          47157,
+          47224,
+          47922
+        ],
+        "is_active": true,
+        "name": "Nymphalidae",
+        "parent_id": 47224,
+        "ancestry": "48460/1/47120/372739/47158/184884/47157/47224",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 2885020,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Ketan Aloni, some rights reserved (CC BY-NC), uploaded by Ketan Aloni",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2885020/square.jpg",
+          "original_dimensions": {
+            "height": 1286,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "Ketan Aloni",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2885020/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2885020/medium.jpg"
+        },
+        "taxon_changes_count": 0,
+        "taxon_schemes_count": 2,
+        "observations_count": 7302823,
+        "flag_counts": {
+          "resolved": 3,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Nymphalidae",
+        "matched_term": "Brushfoot Butterflies",
+        "iconic_taxon_name": "Insecta",
+        "preferred_common_name": "Brush-footed Butterflies"
+      },
+      {
+        "id": 48232,
+        "rank": "order",
+        "rank_level": 40,
+        "iconic_taxon_id": 47126,
+        "ancestor_ids": [
+          48460,
+          47126,
+          211194,
+          47125,
+          47124,
+          48232
+        ],
+        "is_active": true,
+        "name": "Ranunculales",
+        "parent_id": 47124,
+        "ancestry": "48460/47126/211194/47125/47124",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 10459,
+          "license_code": "cc-by-nc-sa",
+          "attribution": "(c) Cody Hough, some rights reserved (CC BY-NC-SA)",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10459/square.jpg",
+          "original_dimensions": {
+            "height": 1789,
+            "width": 2048
+          },
+          "flags": [],
+          "attribution_name": "Cody Hough",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10459/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10459/medium.jpg"
+        },
+        "taxon_changes_count": 7,
+        "taxon_schemes_count": 2,
+        "observations_count": 5057815,
+        "flag_counts": {
+          "resolved": 2,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Ranunculales",
+        "matched_term": "Buttercups, Poppies, and Allies",
+        "iconic_taxon_name": "Plantae",
+        "preferred_common_name": "Buttercups, Poppies, and Allies"
+      },
+      {
+        "id": 48231,
+        "rank": "family",
+        "rank_level": 30,
+        "iconic_taxon_id": 47126,
+        "ancestor_ids": [
+          48460,
+          47126,
+          211194,
+          47125,
+          47124,
+          48232,
+          48231
+        ],
+        "is_active": true,
+        "name": "Ranunculaceae",
+        "parent_id": 48232,
+        "ancestry": "48460/47126/211194/47125/47124/48232",
+        "extinct": false,
+        "provisional": false,
+        "default_photo": {
+          "id": 3063606,
+          "license_code": "cc-by-nc",
+          "attribution": "(c) Colin Ogle, some rights reserved (CC BY-NC), uploaded by Colin Ogle",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3063606/square.jpg",
+          "original_dimensions": {
+            "height": 900,
+            "width": 1200
+          },
+          "flags": [],
+          "attribution_name": "Colin Ogle",
+          "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3063606/square.jpg",
+          "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3063606/medium.jpg"
+        },
+        "taxon_changes_count": 2,
+        "taxon_schemes_count": 2,
+        "observations_count": 3202433,
+        "flag_counts": {
+          "resolved": 0,
+          "unresolved": 0
+        },
+        "current_synonymous_taxon_ids": null,
+        "atlas_id": null,
+        "complete_species_count": null,
+        "wikipedia_url": "http://en.wikipedia.org/wiki/Ranunculaceae",
+        "matched_term": "buttercup family",
+        "iconic_taxon_name": "Plantae",
+        "preferred_common_name": "buttercup family"
+      }
+    ]
+  }
+}
